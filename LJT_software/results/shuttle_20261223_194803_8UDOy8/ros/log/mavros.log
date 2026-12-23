@@ -1,0 +1,28 @@
+[rospy.client][INFO] 2026-12-23 19:48:09,291: init_node, name[/mavros], pid[17883]
+[xmlrpc][INFO] 2026-12-23 19:48:09,292: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:48:09,294: Started XML-RPC server [http://127.0.0.1:35337/]
+[rospy.init][INFO] 2026-12-23 19:48:09,294: ROS Slave URI: [http://127.0.0.1:35337/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:48:09,295: _ready: http://127.0.0.1:35337/
+[rospy.registration][INFO] 2026-12-23 19:48:09,296: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:48:09,297: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 19:48:09,395: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:48:09,422: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:48:09,577: topic[/mavros/state] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:10,888: topic[/mavros/setpoint_raw/local] adding connection to [http://127.0.0.1:36795/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:10,982: topic[/mavros/state] adding connection to [/posctrl_node], count 1
+[rospy.internal][INFO] 2026-12-23 19:48:12,017: topic[/move_base_simple/goal] adding connection to [/global_planning_node], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:15,345: topic[/mavros/state] adding connection to [/goal_rc_node], count 2
+[rospy.internal][INFO] 2026-12-23 19:48:15,772: topic[/mavros/state] removing connection to /goal_rc_node
+[rospy.internal][INFO] 2026-12-23 19:48:18,474: topic[/move_base_simple/goal] adding connection to [/test_goal_shuttle], count 1
+[rospy.internal][INFO] 2026-12-23 19:48:49,983: topic[/mavros/state] adding connection to [/ljt_source_check_18661_1798026529528], count 2
+[rospy.internal][INFO] 2026-12-23 19:48:52,910: topic[/mavros/state] removing connection to /ljt_source_check_18661_1798026529528
+[rospy.internal][INFO] 2026-12-23 19:48:52,989: topic[/mavros/state] adding connection to [/goal_rc_node], count 2
+[rospy.core][INFO] 2026-12-23 19:48:53,877: signal_shutdown [signal-2]
+[rospy.internal][INFO] 2026-12-23 19:48:53,880: topic[/mavros/state] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 2026-12-23 19:48:53,881: topic[/mavros/state] removing connection to /posctrl_node
+[rospy.internal][INFO] 2026-12-23 19:48:53,881: topic[/mavros/state] removing connection to /goal_rc_node
+[rospy.internal][INFO] 2026-12-23 19:48:53,881: topic[/move_base_simple/goal] removing connection to /global_planning_node
+[rospy.internal][INFO] 2026-12-23 19:48:53,884: topic[/move_base_simple/goal] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 2026-12-23 19:48:53,885: topic[/mavros/setpoint_raw/local] removing connection to http://127.0.0.1:36795/
+[rospy.impl.masterslave][INFO] 2026-12-23 19:48:53,886: signal-2
+[rospy.core][INFO] 2026-12-23 19:48:54,492: signal_shutdown [atexit]

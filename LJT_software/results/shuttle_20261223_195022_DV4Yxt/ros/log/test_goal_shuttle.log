@@ -1,0 +1,36 @@
+[rospy.client][INFO] 2026-12-23 19:50:27,399: init_node, name[/test_goal_shuttle], pid[20247]
+[xmlrpc][INFO] 2026-12-23 19:50:27,400: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:50:27,401: Started XML-RPC server [http://127.0.0.1:42141/]
+[rospy.init][INFO] 2026-12-23 19:50:27,401: ROS Slave URI: [http://127.0.0.1:42141/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:50:27,402: _ready: http://127.0.0.1:42141/
+[rospy.registration][INFO] 2026-12-23 19:50:27,419: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:50:27,419: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 19:50:27,502: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:50:27,512: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:50:29,778: topic[/mavros/state] adding connection to [http://127.0.0.1:33349/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:29,817: topic[/tobe_grid/grid_map/mapodom] adding connection to [http://127.0.0.1:33409/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:30,735: topic[/Odometry_imu] adding connection to [http://127.0.0.1:45347/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:31,010: topic[/ctrl_state] adding connection to [http://127.0.0.1:40209/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:31,821: topic[/planner_state] adding connection to [http://127.0.0.1:43745/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:31,847: topic[/error_occurred] adding connection to [http://127.0.0.1:43745/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:38,458: topic[/move_base_simple/goal] adding connection to [http://127.0.0.1:33349/], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:38,610: topic[/move_base_simple/goal] adding connection to [http://127.0.0.1:42141/], count 1
+[rospy.internal][INFO] 2026-12-23 19:50:38,626: topic[/move_base_simple/goal] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:38,774: topic[/move_base_simple/goal] adding connection to [/global_planning_node], count 1
+[rospy.internal][INFO] 2026-12-23 19:51:08,418: topic impl's ref count is zero, deleting topic /move_base_simple/goal...
+[rospy.internal][INFO] 2026-12-23 19:51:08,419: topic[/move_base_simple/goal] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 2026-12-23 19:51:08,419: topic[/move_base_simple/goal] removing connection to /global_planning_node
+[rospy.internal][INFO] 2026-12-23 19:51:08,427: topic[/move_base_simple/goal] removing connection to http://127.0.0.1:42141/
+[rospy.internal][INFO] 2026-12-23 19:51:08,431: topic impl's ref count is zero, deleting topic /cur_tar_pt...
+[rospy.internal][INFO] 2026-12-23 19:51:08,436: topic impl's ref count is zero, deleting topic /preview_goal_marker...
+[rospy.internal][INFO] 2026-12-23 19:51:12,835: topic[/move_base_simple/goal] adding connection to [http://127.0.0.1:38607/], count 1
+[rospy.internal][INFO] 2026-12-23 19:51:13,760: topic[/Odometry_imu] removing connection to http://127.0.0.1:45347/
+[rospy.internal][INFO] 2026-12-23 19:51:13,764: topic[/mavros/state] removing connection to http://127.0.0.1:33349/
+[rospy.internal][INFO] 2026-12-23 19:51:13,771: topic[/move_base_simple/goal] removing connection to http://127.0.0.1:33349/
+[rospy.internal][INFO] 2026-12-23 19:51:13,772: topic[/tobe_grid/grid_map/mapodom] removing connection to http://127.0.0.1:33409/
+[rospy.internal][INFO] 2026-12-23 19:51:13,795: topic[/move_base_simple/goal] removing connection to http://127.0.0.1:38607/
+[rospy.internal][INFO] 2026-12-23 19:51:13,918: topic[/ctrl_state] removing connection to http://127.0.0.1:40209/
+[rospy.internal][INFO] 2026-12-23 19:51:13,941: topic[/planner_state] removing connection to http://127.0.0.1:43745/
+[rospy.internal][INFO] 2026-12-23 19:51:13,944: topic[/error_occurred] removing connection to http://127.0.0.1:43745/
+[rospy.core][INFO] 2026-12-23 19:51:15,071: signal_shutdown [atexit]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:51:15,084: atexit

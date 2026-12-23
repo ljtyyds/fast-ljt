@@ -1,0 +1,3 @@
+max_step = 3
+deadband = 100
+goal_duration = 0.2

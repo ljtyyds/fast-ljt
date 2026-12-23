@@ -1,0 +1,385 @@
+[33m[WARN] [1798026631.758588281]: [RRT*] param: steer_length: 3[0m
+[33m[WARN] [1798026631.765953773]: [RRT*] param: search_radius: 9[0m
+[33m[WARN] [1798026631.766039019]: [RRT*] param: search_time: 0.02[0m
+[33m[WARN] [1798026631.766066443]: [RRT*] param: max_tree_node_nums: 50000[0m
+[33m[WARN] [1798026631.766105482]: [RRT*] param: use_informed_sampling: 0[0m
+[33m[WARN] [1798026631.766124713]: [RRT*] param: use_GUILD_sampling: 0[0m
+[31m[ERROR] [1798026640.106326418]: No valid points found![0m
+[31m[ERROR] [1798026640.107606925]: No valid points found![0m
+[31m[ERROR] [1798026640.155284772]: No valid points found![0m
+[31m[ERROR] [1798026640.155707320]: No valid points found![0m
+[31m[ERROR] [1798026640.200115279]: No valid points found![0m
+[31m[ERROR] [1798026640.200863449]: No valid points found![0m
+[31m[ERROR] [1798026640.332099255]: No valid points found![0m
+[31m[ERROR] [1798026640.332592169]: No valid points found![0m
+[31m[ERROR] [1798026640.381464574]: No valid points found![0m
+[31m[ERROR] [1798026640.381900625]: No valid points found![0m
+[31m[ERROR] [1798026640.450907742]: No valid points found![0m
+[31m[ERROR] [1798026640.451890626]: No valid points found![0m
+[31m[ERROR] [1798026640.507792107]: No valid points found![0m
+[31m[ERROR] [1798026640.508468663]: No valid points found![0m
+[31m[ERROR] [1798026640.586150280]: No valid points found![0m
+[31m[ERROR] [1798026640.587058126]: No valid points found![0m
+[31m[ERROR] [1798026640.697313133]: No valid points found![0m
+[31m[ERROR] [1798026640.697967322]: No valid points found![0m
+[31m[ERROR] [1798026640.772404361]: No valid points found![0m
+[31m[ERROR] [1798026640.773011095]: No valid points found![0m
+[31m[ERROR] [1798026640.815502854]: No valid points found![0m
+[31m[ERROR] [1798026640.818128857]: No valid points found![0m
+[31m[ERROR] [1798026640.881270736]: No valid points found![0m
+[31m[ERROR] [1798026640.884191931]: No valid points found![0m
+[31m[ERROR] [1798026640.946225171]: No valid points found![0m
+[31m[ERROR] [1798026640.946881280]: No valid points found![0m
+[31m[ERROR] [1798026641.001143960]: No valid points found![0m
+[31m[ERROR] [1798026641.001577324]: No valid points found![0m
+[31m[ERROR] [1798026641.053092279]: No valid points found![0m
+[31m[ERROR] [1798026641.053732676]: No valid points found![0m
+[31m[ERROR] [1798026641.149734025]: No valid points found![0m
+[31m[ERROR] [1798026641.150193019]: No valid points found![0m
+[31m[ERROR] [1798026641.190137468]: No valid points found![0m
+[31m[ERROR] [1798026641.190582159]: No valid points found![0m
+[31m[ERROR] [1798026641.291755835]: No valid points found![0m
+[31m[ERROR] [1798026641.292244493]: No valid points found![0m
+[31m[ERROR] [1798026641.367002343]: No valid points found![0m
+[31m[ERROR] [1798026641.367652500]: No valid points found![0m
+[31m[ERROR] [1798026641.441245936]: No valid points found![0m
+[31m[ERROR] [1798026641.441745858]: No valid points found![0m
+[31m[ERROR] [1798026641.495804769]: No valid points found![0m
+[31m[ERROR] [1798026641.496263411]: No valid points found![0m
+[31m[ERROR] [1798026641.602682500]: No valid points found![0m
+[31m[ERROR] [1798026641.603715589]: No valid points found![0m
+[31m[ERROR] [1798026641.660353624]: No valid points found![0m
+[31m[ERROR] [1798026641.661088770]: No valid points found![0m
+[31m[ERROR] [1798026641.790664837]: No valid points found![0m
+[31m[ERROR] [1798026641.791157143]: No valid points found![0m
+[31m[ERROR] [1798026641.961562497]: No valid points found![0m
+[31m[ERROR] [1798026641.962180238]: No valid points found![0m
+[31m[ERROR] [1798026642.028979013]: No valid points found![0m
+[31m[ERROR] [1798026642.029804876]: No valid points found![0m
+[31m[ERROR] [1798026642.154781904]: No valid points found![0m
+[31m[ERROR] [1798026642.155481370]: No valid points found![0m
+[31m[ERROR] [1798026642.261111462]: No valid points found![0m
+[31m[ERROR] [1798026642.262063785]: No valid points found![0m
+[31m[ERROR] [1798026642.299124715]: No valid points found![0m
+[31m[ERROR] [1798026642.299642043]: No valid points found![0m
+[31m[ERROR] [1798026642.347396825]: No valid points found![0m
+[31m[ERROR] [1798026642.348027206]: No valid points found![0m
+[31m[ERROR] [1798026642.413167800]: No valid points found![0m
+[31m[ERROR] [1798026642.413593707]: No valid points found![0m
+[31m[ERROR] [1798026642.537775399]: No valid points found![0m
+[31m[ERROR] [1798026642.538521648]: No valid points found![0m
+[31m[ERROR] [1798026642.596223619]: No valid points found![0m
+[31m[ERROR] [1798026642.597391615]: No valid points found![0m
+[31m[ERROR] [1798026642.641464077]: No valid points found![0m
+[31m[ERROR] [1798026642.642123321]: No valid points found![0m
+[31m[ERROR] [1798026645.392698668]: No valid points found![0m
+[31m[ERROR] [1798026645.393155005]: No valid points found![0m
+[31m[ERROR] [1798026645.463720310]: No valid points found![0m
+[31m[ERROR] [1798026645.464857650]: No valid points found![0m
+[31m[ERROR] [1798026645.505317737]: No valid points found![0m
+[31m[ERROR] [1798026645.505895639]: No valid points found![0m
+[31m[ERROR] [1798026645.564780195]: No valid points found![0m
+[31m[ERROR] [1798026645.565315698]: No valid points found![0m
+[31m[ERROR] [1798026645.626038372]: No valid points found![0m
+[31m[ERROR] [1798026645.627505525]: No valid points found![0m
+[31m[ERROR] [1798026645.699779608]: No valid points found![0m
+[31m[ERROR] [1798026645.700390980]: No valid points found![0m
+[31m[ERROR] [1798026645.745642403]: No valid points found![0m
+[31m[ERROR] [1798026645.746119188]: No valid points found![0m
+[31m[ERROR] [1798026645.816933540]: No valid points found![0m
+[31m[ERROR] [1798026645.821365815]: No valid points found![0m
+[31m[ERROR] [1798026645.822012226]: No valid points found![0m
+[31m[ERROR] [1798026645.933254092]: No valid points found![0m
+[31m[ERROR] [1798026645.933797626]: No valid points found![0m
+[31m[ERROR] [1798026645.993781188]: No valid points found![0m
+[31m[ERROR] [1798026645.994323027]: No valid points found![0m
+[31m[ERROR] [1798026646.050121704]: No valid points found![0m
+[31m[ERROR] [1798026646.050562393]: No valid points found![0m
+[31m[ERROR] [1798026646.166002495]: No valid points found![0m
+[31m[ERROR] [1798026646.167514702]: No valid points found![0m
+[31m[ERROR] [1798026646.244897060]: No valid points found![0m
+[31m[ERROR] [1798026646.245441266]: No valid points found![0m
+[31m[ERROR] [1798026646.287884403]: No valid points found![0m
+[31m[ERROR] [1798026646.288355588]: No valid points found![0m
+[31m[ERROR] [1798026646.325471346]: No valid points found![0m
+[31m[ERROR] [1798026646.325868965]: No valid points found![0m
+[31m[ERROR] [1798026646.419848513]: No valid points found![0m
+[31m[ERROR] [1798026646.420303987]: No valid points found![0m
+[31m[ERROR] [1798026646.477116323]: No valid points found![0m
+[31m[ERROR] [1798026646.477522198]: No valid points found![0m
+[31m[ERROR] [1798026646.599695137]: No valid points found![0m
+[31m[ERROR] [1798026646.600235599]: No valid points found![0m
+[31m[ERROR] [1798026646.674566024]: No valid points found![0m
+[31m[ERROR] [1798026646.675879613]: No valid points found![0m
+[31m[ERROR] [1798026646.728075107]: No valid points found![0m
+[31m[ERROR] [1798026646.728496501]: No valid points found![0m
+[31m[ERROR] [1798026646.808895946]: No valid points found![0m
+[31m[ERROR] [1798026646.809801452]: No valid points found![0m
+[31m[ERROR] [1798026646.851301356]: No valid points found![0m
+[31m[ERROR] [1798026646.851786492]: No valid points found![0m
+[31m[ERROR] [1798026646.937444838]: No valid points found![0m
+[31m[ERROR] [1798026646.938189358]: No valid points found![0m
+[31m[ERROR] [1798026647.004896188]: No valid points found![0m
+[31m[ERROR] [1798026647.005840733]: No valid points found![0m
+[31m[ERROR] [1798026647.058794382]: No valid points found![0m
+[31m[ERROR] [1798026647.059557781]: No valid points found![0m
+[31m[ERROR] [1798026647.122149097]: No valid points found![0m
+[31m[ERROR] [1798026647.123717621]: No valid points found![0m
+[31m[ERROR] [1798026647.173790469]: No valid points found![0m
+[31m[ERROR] [1798026647.174411281]: No valid points found![0m
+[31m[ERROR] [1798026647.370638742]: No valid points found![0m
+[31m[ERROR] [1798026647.371058280]: No valid points found![0m
+[31m[ERROR] [1798026647.430614336]: No valid points found![0m
+[31m[ERROR] [1798026647.431501826]: No valid points found![0m
+[31m[ERROR] [1798026647.468175819]: No valid points found![0m
+[31m[ERROR] [1798026647.469203369]: No valid points found![0m
+[31m[ERROR] [1798026647.512889387]: No valid points found![0m
+[31m[ERROR] [1798026647.514068069]: No valid points found![0m
+[31m[ERROR] [1798026647.608814806]: No valid points found![0m
+[31m[ERROR] [1798026647.609599708]: No valid points found![0m
+[31m[ERROR] [1798026647.658682892]: No valid points found![0m
+[31m[ERROR] [1798026647.662262327]: No valid points found![0m
+[31m[ERROR] [1798026647.725921415]: No valid points found![0m
+[31m[ERROR] [1798026647.726531155]: No valid points found![0m
+[31m[ERROR] [1798026647.804556939]: No valid points found![0m
+[31m[ERROR] [1798026647.805029307]: No valid points found![0m
+[31m[ERROR] [1798026647.860646101]: No valid points found![0m
+[31m[ERROR] [1798026647.861065255]: No valid points found![0m
+[31m[ERROR] [1798026647.924344580]: No valid points found![0m
+[31m[ERROR] [1798026647.924844372]: No valid points found![0m
+[31m[ERROR] [1798026647.968446584]: No valid points found![0m
+[31m[ERROR] [1798026647.968906089]: No valid points found![0m
+[31m[ERROR] [1798026648.013582917]: No valid points found![0m
+[31m[ERROR] [1798026648.014082868]: No valid points found![0m
+[31m[ERROR] [1798026648.074349973]: No valid points found![0m
+[31m[ERROR] [1798026648.074762471]: No valid points found![0m
+[31m[ERROR] [1798026651.902138228]: No valid points found![0m
+[31m[ERROR] [1798026651.902952248]: No valid points found![0m
+[31m[ERROR] [1798026652.049050799]: No valid points found![0m
+[31m[ERROR] [1798026652.050377184]: No valid points found![0m
+[31m[ERROR] [1798026652.098820491]: No valid points found![0m
+[31m[ERROR] [1798026652.099312185]: No valid points found![0m
+[31m[ERROR] [1798026652.146417076]: No valid points found![0m
+[31m[ERROR] [1798026652.147298645]: No valid points found![0m
+[31m[ERROR] [1798026652.206508002]: No valid points found![0m
+[31m[ERROR] [1798026652.207225385]: No valid points found![0m
+[31m[ERROR] [1798026652.265159268]: No valid points found![0m
+[31m[ERROR] [1798026652.266141377]: No valid points found![0m
+[31m[ERROR] [1798026652.356740278]: No valid points found![0m
+[31m[ERROR] [1798026652.357472316]: No valid points found![0m
+[31m[ERROR] [1798026652.425071680]: No valid points found![0m
+[31m[ERROR] [1798026652.425877572]: No valid points found![0m
+[31m[ERROR] [1798026652.466918197]: No valid points found![0m
+[31m[ERROR] [1798026652.467393541]: No valid points found![0m
+[31m[ERROR] [1798026652.509695401]: No valid points found![0m
+[31m[ERROR] [1798026652.510079004]: No valid points found![0m
+[31m[ERROR] [1798026652.569599774]: No valid points found![0m
+[31m[ERROR] [1798026652.570103213]: No valid points found![0m
+[31m[ERROR] [1798026652.629896069]: No valid points found![0m
+[31m[ERROR] [1798026652.630363349]: No valid points found![0m
+[31m[ERROR] [1798026652.708299147]: No valid points found![0m
+[31m[ERROR] [1798026652.725701314]: No valid points found![0m
+[31m[ERROR] [1798026652.814590356]: No valid points found![0m
+[31m[ERROR] [1798026652.815583025]: No valid points found![0m
+[31m[ERROR] [1798026652.874165557]: No valid points found![0m
+[31m[ERROR] [1798026652.879486680]: No valid points found![0m
+[31m[ERROR] [1798026652.944898154]: No valid points found![0m
+[31m[ERROR] [1798026652.945824393]: No valid points found![0m
+[31m[ERROR] [1798026653.009998819]: No valid points found![0m
+[31m[ERROR] [1798026653.010551215]: No valid points found![0m
+[31m[ERROR] [1798026653.056474110]: No valid points found![0m
+[31m[ERROR] [1798026653.057091943]: No valid points found![0m
+[31m[ERROR] [1798026653.128593407]: No valid points found![0m
+[31m[ERROR] [1798026653.129810227]: No valid points found![0m
+[31m[ERROR] [1798026658.583164305]: No valid points found![0m
+[31m[ERROR] [1798026658.587410190]: No valid points found![0m
+[31m[ERROR] [1798026658.711486953]: No valid points found![0m
+[31m[ERROR] [1798026658.712598910]: No valid points found![0m
+[31m[ERROR] [1798026658.778986389]: No valid points found![0m
+[31m[ERROR] [1798026658.779527744]: No valid points found![0m
+[31m[ERROR] [1798026658.849761860]: No valid points found![0m
+[31m[ERROR] [1798026658.850600804]: No valid points found![0m
+[31m[ERROR] [1798026658.913076784]: No valid points found![0m
+[31m[ERROR] [1798026658.913604604]: No valid points found![0m
+[31m[ERROR] [1798026658.961295645]: No valid points found![0m
+[31m[ERROR] [1798026658.962035489]: No valid points found![0m
+[31m[ERROR] [1798026659.023395215]: No valid points found![0m
+[31m[ERROR] [1798026659.024456550]: No valid points found![0m
+[31m[ERROR] [1798026659.075084801]: No valid points found![0m
+[31m[ERROR] [1798026659.075568654]: No valid points found![0m
+[31m[ERROR] [1798026659.174529917]: No valid points found![0m
+[31m[ERROR] [1798026659.175099687]: No valid points found![0m
+[31m[ERROR] [1798026659.226040565]: No valid points found![0m
+[31m[ERROR] [1798026659.226896500]: No valid points found![0m
+[31m[ERROR] [1798026659.278936697]: No valid points found![0m
+[31m[ERROR] [1798026659.280084172]: No valid points found![0m
+[31m[ERROR] [1798026659.351627583]: No valid points found![0m
+[31m[ERROR] [1798026659.352784818]: No valid points found![0m
+[31m[ERROR] [1798026659.456162006]: No valid points found![0m
+[31m[ERROR] [1798026659.456602437]: No valid points found![0m
+[31m[ERROR] [1798026659.512794281]: No valid points found![0m
+[31m[ERROR] [1798026659.513229400]: No valid points found![0m
+[31m[ERROR] [1798026659.560516180]: No valid points found![0m
+[31m[ERROR] [1798026659.560945603]: No valid points found![0m
+[31m[ERROR] [1798026659.598122918]: No valid points found![0m
+[31m[ERROR] [1798026659.598677841]: No valid points found![0m
+[31m[ERROR] [1798026659.711548774]: No valid points found![0m
+[31m[ERROR] [1798026659.712034163]: No valid points found![0m
+[31m[ERROR] [1798026659.761878636]: No valid points found![0m
+[31m[ERROR] [1798026659.762384057]: No valid points found![0m
+[31m[ERROR] [1798026659.821677317]: No valid points found![0m
+[31m[ERROR] [1798026659.822296845]: No valid points found![0m
+[31m[ERROR] [1798026659.889677440]: No valid points found![0m
+[31m[ERROR] [1798026659.891204453]: No valid points found![0m
+[31m[ERROR] [1798026659.953689174]: No valid points found![0m
+[31m[ERROR] [1798026659.954607122]: No valid points found![0m
+[31m[ERROR] [1798026660.036134708]: No valid points found![0m
+[31m[ERROR] [1798026660.036742716]: No valid points found![0m
+[31m[ERROR] [1798026660.097506229]: No valid points found![0m
+[31m[ERROR] [1798026660.097927173]: No valid points found![0m
+[31m[ERROR] [1798026660.135534663]: No valid points found![0m
+[31m[ERROR] [1798026660.136041203]: No valid points found![0m
+[31m[ERROR] [1798026660.205215651]: No valid points found![0m
+[31m[ERROR] [1798026660.208639965]: No valid points found![0m
+[31m[ERROR] [1798026660.250021900]: No valid points found![0m
+[31m[ERROR] [1798026660.250598389]: No valid points found![0m
+[31m[ERROR] [1798026660.320393165]: No valid points found![0m
+[31m[ERROR] [1798026660.320889850]: No valid points found![0m
+[31m[ERROR] [1798026663.719535130]: No valid points found![0m
+[31m[ERROR] [1798026663.720088899]: No valid points found![0m
+[31m[ERROR] [1798026663.768986959]: No valid points found![0m
+[31m[ERROR] [1798026663.769472603]: No valid points found![0m
+[31m[ERROR] [1798026663.894038170]: No valid points found![0m
+[31m[ERROR] [1798026663.894787036]: No valid points found![0m
+[31m[ERROR] [1798026663.984004269]: No valid points found![0m
+[31m[ERROR] [1798026663.984486682]: No valid points found![0m
+[31m[ERROR] [1798026664.023416943]: No valid points found![0m
+[31m[ERROR] [1798026664.024371432]: No valid points found![0m
+[31m[ERROR] [1798026664.094307622]: No valid points found![0m
+[31m[ERROR] [1798026664.094939372]: No valid points found![0m
+[31m[ERROR] [1798026664.168587476]: No valid points found![0m
+[31m[ERROR] [1798026664.169179003]: No valid points found![0m
+[31m[ERROR] [1798026664.207095123]: No valid points found![0m
+[31m[ERROR] [1798026664.209110624]: No valid points found![0m
+[31m[ERROR] [1798026664.281369920]: No valid points found![0m
+[31m[ERROR] [1798026664.281908650]: No valid points found![0m
+[31m[ERROR] [1798026664.346484675]: No valid points found![0m
+[31m[ERROR] [1798026664.347025421]: No valid points found![0m
+[31m[ERROR] [1798026664.385812865]: No valid points found![0m
+[31m[ERROR] [1798026664.386764314]: No valid points found![0m
+[31m[ERROR] [1798026664.455275602]: No valid points found![0m
+[31m[ERROR] [1798026664.456211340]: No valid points found![0m
+[31m[ERROR] [1798026664.565297520]: No valid points found![0m
+[31m[ERROR] [1798026664.565827130]: No valid points found![0m
+[31m[ERROR] [1798026664.634595016]: No valid points found![0m
+[31m[ERROR] [1798026664.635192368]: No valid points found![0m
+[31m[ERROR] [1798026664.686182098]: No valid points found![0m
+[31m[ERROR] [1798026664.686659391]: No valid points found![0m
+[31m[ERROR] [1798026664.832727327]: No valid points found![0m
+[31m[ERROR] [1798026664.833239178]: No valid points found![0m
+[31m[ERROR] [1798026664.887241170]: No valid points found![0m
+[31m[ERROR] [1798026664.887664993]: No valid points found![0m
+[31m[ERROR] [1798026664.949725472]: No valid points found![0m
+[31m[ERROR] [1798026664.950386533]: No valid points found![0m
+[31m[ERROR] [1798026665.005848912]: No valid points found![0m
+[31m[ERROR] [1798026665.006516884]: No valid points found![0m
+[31m[ERROR] [1798026665.104469590]: No valid points found![0m
+[31m[ERROR] [1798026665.105155450]: No valid points found![0m
+[31m[ERROR] [1798026665.239579007]: No valid points found![0m
+[31m[ERROR] [1798026665.240067979]: No valid points found![0m
+[31m[ERROR] [1798026665.278535132]: No valid points found![0m
+[31m[ERROR] [1798026665.279060839]: No valid points found![0m
+[31m[ERROR] [1798026665.318300088]: No valid points found![0m
+[31m[ERROR] [1798026665.318758022]: No valid points found![0m
+[31m[ERROR] [1798026665.358030230]: No valid points found![0m
+[31m[ERROR] [1798026665.358526785]: No valid points found![0m
+[31m[ERROR] [1798026665.425217673]: No valid points found![0m
+[31m[ERROR] [1798026665.425625689]: No valid points found![0m
+[31m[ERROR] [1798026665.493861025]: No valid points found![0m
+[31m[ERROR] [1798026665.494284560]: No valid points found![0m
+[31m[ERROR] [1798026665.539597991]: No valid points found![0m
+[31m[ERROR] [1798026665.540021174]: No valid points found![0m
+[31m[ERROR] [1798026665.606441769]: No valid points found![0m
+[31m[ERROR] [1798026665.613852376]: No valid points found![0m
+[31m[ERROR] [1798026665.668630667]: No valid points found![0m
+[31m[ERROR] [1798026665.669078200]: No valid points found![0m
+[31m[ERROR] [1798026665.751636979]: No valid points found![0m
+[31m[ERROR] [1798026665.752086465]: No valid points found![0m
+[31m[ERROR] [1798026665.803712597]: No valid points found![0m
+[31m[ERROR] [1798026665.804178594]: No valid points found![0m
+[31m[ERROR] [1798026665.849382718]: No valid points found![0m
+[31m[ERROR] [1798026665.849777517]: No valid points found![0m
+[31m[ERROR] [1798026665.902823783]: No valid points found![0m
+[31m[ERROR] [1798026665.903238806]: No valid points found![0m
+[31m[ERROR] [1798026665.993512500]: No valid points found![0m
+[31m[ERROR] [1798026665.994032670]: No valid points found![0m
+[31m[ERROR] [1798026666.043247077]: No valid points found![0m
+[31m[ERROR] [1798026666.043992070]: No valid points found![0m
+[31m[ERROR] [1798026666.087860232]: No valid points found![0m
+[31m[ERROR] [1798026666.088408690]: No valid points found![0m
+[31m[ERROR] [1798026666.207474688]: No valid points found![0m
+[31m[ERROR] [1798026666.208026249]: No valid points found![0m
+... logging to /home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log/097877d4-fec7-11f1-9ba0-832a09dac024/roslaunch-fast-20267.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/isolated_planner.launch
+[1mstarted roslaunch server http://127.0.0.1:33249/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /global_planning_node/ChiVec: [10000.0, 10000.0...
+ * /global_planning_node/DilateRadius: 0.3
+ * /global_planning_node/EnergyWeights: [1.0, 1.0, 1.0, 0.3]
+ * /global_planning_node/ErrorTopic: /error_occurred
+ * /global_planning_node/ExtandBoundaryDis: 2.0
+ * /global_planning_node/FromOdomTargetTopic: /move_base_simple...
+ * /global_planning_node/GoalTol: 0.3
+ * /global_planning_node/GravAcc: 9.8
+ * /global_planning_node/HorizDrag: 0.7
+ * /global_planning_node/IntegralIntervs: 16
+ * /global_planning_node/LoopRate: 200.0
+ * /global_planning_node/MapBound: [-3.0, 3.0, -3.0,...
+ * /global_planning_node/MapOdomTopic: /tobe_grid/grid_m...
+ * /global_planning_node/MapTopic: /voxel_map
+ * /global_planning_node/MaxBdrMag: 1.1
+ * /global_planning_node/MaxReplanTime: 0.05
+ * /global_planning_node/MaxThrust: 40.0
+ * /global_planning_node/MaxTiltAngle: 0.2
+ * /global_planning_node/MaxVelMag: 1.0
+ * /global_planning_node/MinThrust: 2.0
+ * /global_planning_node/OdomTopic: /Odometry_imu
+ * /global_planning_node/ParasDrag: 0.01
+ * /global_planning_node/RRT_Star/max_tree_node_nums: 50000
+ * /global_planning_node/RRT_Star/search_radius: 9.0
+ * /global_planning_node/RRT_Star/search_time: 0.02
+ * /global_planning_node/RRT_Star/steer_length: 3.0
+ * /global_planning_node/RRT_Star/use_GUILD_sampling: False
+ * /global_planning_node/RRT_Star/use_informed_sampling: False
+ * /global_planning_node/RelCostTol: 1e-05
+ * /global_planning_node/SmoothingEps: 0.01
+ * /global_planning_node/SpeedEps: 0.0001
+ * /global_planning_node/StateTopic: /planner_state
+ * /global_planning_node/TargetTopic: /move_base_simple...
+ * /global_planning_node/TimeoutRRT: 0.01
+ * /global_planning_node/TrajCheckTime: 1.0
+ * /global_planning_node/VehicleMass: 2.3
+ * /global_planning_node/VertDrag: 0.8
+ * /global_planning_node/VoxelWidth: 0.1
+ * /global_planning_node/WeightT: 10.0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    global_planning_node (gcopter/global_planning)
+
+[1mROS_MASTER_URI=http://127.0.0.1:21457[0m
+]2;/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/isolated_planner.launch http://127.0.0.1:21457
+[1mprocess[global_planning_node-1]: started with pid [20412][0m
+[global_planning_node-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

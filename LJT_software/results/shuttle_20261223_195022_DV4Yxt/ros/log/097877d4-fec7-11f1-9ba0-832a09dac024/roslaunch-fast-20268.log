@@ -1,0 +1,67 @@
+[roslaunch][INFO] 2026-12-23 19:50:29,684: Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+[roslaunch][INFO] 2026-12-23 19:50:29,693: Done checking log file disk usage. Usage is <1GB.
+[roslaunch][INFO] 2026-12-23 19:50:29,696: roslaunch starting with args ['/opt/ros/noetic/bin/roslaunch', 'gcopter', 'traj.launch']
+[roslaunch][INFO] 2026-12-23 19:50:29,697: roslaunch env is environ({'SHELL': '/bin/bash', 'ROS_VERSION': '1', 'PKG_CONFIG_PATH': '/home/fast/LJT_software/devel/lib/pkgconfig:/home/fast/Rofly_Software2/devel/lib/pkgconfig:/opt/ros/noetic/lib/pkgconfig', 'ROS_PYTHON_VERSION': '3', 'LC_ADDRESS': 'zh_CN.UTF-8', 'LC_NAME': 'zh_CN.UTF-8', 'PARENT_NET': 'net:[4026531969]', 'LC_MONETARY': 'zh_CN.UTF-8', 'ROS_PACKAGE_PATH': '/home/fast/LJT_software/src:/home/fast/Rofly_Software2/src:/opt/ros/noetic/share', 'ROSLISP_PACKAGE_DIRECTORIES': '/home/fast/LJT_software/devel/share/common-lisp:/home/fast/Rofly_Software2/devel/share/common-lisp', 'PWD': '/home/fast/LJT_software/src/ljt_trajectory_demo', 'LOGNAME': 'fast', 'LJT_SHUTTLE_RESULTS': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt', 'XDG_SESSION_TYPE': 'tty', 'ROS_LOG_DIR': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log', 'MOTD_SHOWN': 'pam', 'ROS_IP': '127.0.0.1', 'HOME': '/home/fast', 'LC_PAPER': 'zh_CN.UTF-8', 'LANG': 'en_US.UTF-8', 'ROS_ETC_DIR': '/opt/ros/noetic/etc/ros', 'CMAKE_PREFIX_PATH': '/home/fast/LJT_software/devel:/home/fast/Rofly_Software2/devel:/opt/ros/noetic', 'SSH_CONNECTION': '10.200.1.168 55668 10.200.2.125 22', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/fast/Rofly_Software2/devel/lib/python3/dist-packages:/opt/ros/noetic/lib/python3/dist-packages', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'USER': 'fast', 'ROS_HOME': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros', 'SHLVL': '2', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'ROS_MASTER_URI': 'http://127.0.0.1:21457', 'MPLCONFIGDIR': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/mpl', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'XDG_SESSION_ID': '18', 'PYTHONDONTWRITEBYTECODE': '1', 'LD_LIBRARY_PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/home/fast/LJT_software/devel/lib:/home/fast/Rofly_Software2/devel/lib:/opt/ros/noetic/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib', 'XDG_RUNTIME_DIR': '/run/user/1000', 'ARCHDIR': 'LinuxARM', 'SSH_CLIENT': '10.200.1.168 55668 22', 'EUSDIR': '/opt/ros/noetic/share/euslisp/jskeus/eus/', 'LC_TIME': 'zh_CN.UTF-8', 'PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_ROOT': '/opt/ros/noetic/share/ros', 'ROS_DISTRO': 'noetic', 'LC_NUMERIC': 'zh_CN.UTF-8', 'OLDPWD': '/home/fast/LJT_software', '_': '/usr/bin/timeout', 'ROS_LOG_FILENAME': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log/097877d4-fec7-11f1-9ba0-832a09dac024/roslaunch-fast-20268.log'})
+[roslaunch][INFO] 2026-12-23 19:50:29,697: starting in server mode
+[roslaunch.parent][INFO] 2026-12-23 19:50:29,698: starting roslaunch parent run
+[roslaunch][INFO] 2026-12-23 19:50:29,699: loading roscore config file /opt/ros/noetic/etc/ros/roscore.xml
+[roslaunch][INFO] 2026-12-23 19:50:30,396: Added core node of type [rosout/rosout] in namespace [/]
+[roslaunch.config][INFO] 2026-12-23 19:50:30,396: loading config file /home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/gcopter/launch/traj.launch
+[roslaunch][INFO] 2026-12-23 19:50:30,398: Added node of type [gcopter/traj_server_node] in namespace [/]
+[roslaunch][INFO] 2026-12-23 19:50:30,398: ... selected machine [] for node of type [gcopter/traj_server_node]
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,402: start_process_monitor: creating ProcessMonitor
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,403: created process monitor <ProcessMonitor(ProcessMonitor-1, initial daemon)>
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,420: start_process_monitor: ProcessMonitor started
+[roslaunch.parent][INFO] 2026-12-23 19:50:30,421: starting parent XML-RPC server
+[roslaunch.server][INFO] 2026-12-23 19:50:30,421: starting roslaunch XML-RPC server
+[roslaunch.server][INFO] 2026-12-23 19:50:30,422: waiting for roslaunch XML-RPC server to initialize
+[xmlrpc][INFO] 2026-12-23 19:50:30,422: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:50:30,423: Started XML-RPC server [http://127.0.0.1:43333/]
+[xmlrpc][INFO] 2026-12-23 19:50:30,424: xml rpc node: starting XML-RPC server
+[roslaunch][INFO] 2026-12-23 19:50:30,438: started roslaunch server http://127.0.0.1:43333/
+[roslaunch.parent][INFO] 2026-12-23 19:50:30,438: ... parent XML-RPC server started
+[roslaunch][INFO] 2026-12-23 19:50:30,439: master.is_running[http://127.0.0.1:21457]
+[roslaunch][INFO] 2026-12-23 19:50:30,445: master.is_running[http://127.0.0.1:21457]
+[roslaunch][INFO] 2026-12-23 19:50:30,460: ROS_MASTER_URI=http://127.0.0.1:21457
+[roslaunch][INFO] 2026-12-23 19:50:30,472: setting /roslaunch/uris/host_127_0_0_1__43333' to http://127.0.0.1:43333/
+[roslaunch][INFO] 2026-12-23 19:50:30,476: load_parameters starting ...
+[roslaunch][INFO] 2026-12-23 19:50:30,486: ... load_parameters complete
+[roslaunch][INFO] 2026-12-23 19:50:30,487: launch_nodes: launching local nodes ...
+[roslaunch][INFO] 2026-12-23 19:50:30,487: ... preparing to launch node of type [gcopter/traj_server_node]
+[roslaunch][INFO] 2026-12-23 19:50:30,487: create_node_process: package[gcopter] type[traj_server_node] machine[Machine(name[] env_loader[None] address[localhost] ssh_port[22] user[None] assignable[True] timeout[10.0])] master_uri[http://127.0.0.1:21457]
+[roslaunch][INFO] 2026-12-23 19:50:30,487: process[traj_server_node-1]: env[{'SHELL': '/bin/bash', 'ROS_VERSION': '1', 'PKG_CONFIG_PATH': '/home/fast/LJT_software/devel/lib/pkgconfig:/home/fast/Rofly_Software2/devel/lib/pkgconfig:/opt/ros/noetic/lib/pkgconfig', 'ROS_PYTHON_VERSION': '3', 'LC_ADDRESS': 'zh_CN.UTF-8', 'LC_NAME': 'zh_CN.UTF-8', 'PARENT_NET': 'net:[4026531969]', 'LC_MONETARY': 'zh_CN.UTF-8', 'ROS_PACKAGE_PATH': '/home/fast/LJT_software/src:/home/fast/Rofly_Software2/src:/opt/ros/noetic/share', 'ROSLISP_PACKAGE_DIRECTORIES': '/home/fast/LJT_software/devel/share/common-lisp:/home/fast/Rofly_Software2/devel/share/common-lisp', 'PWD': '/home/fast/LJT_software/src/ljt_trajectory_demo', 'LOGNAME': 'fast', 'LJT_SHUTTLE_RESULTS': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt', 'XDG_SESSION_TYPE': 'tty', 'ROS_LOG_DIR': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log', 'MOTD_SHOWN': 'pam', 'ROS_IP': '127.0.0.1', 'HOME': '/home/fast', 'LC_PAPER': 'zh_CN.UTF-8', 'LANG': 'en_US.UTF-8', 'ROS_ETC_DIR': '/opt/ros/noetic/etc/ros', 'CMAKE_PREFIX_PATH': '/home/fast/LJT_software/devel:/home/fast/Rofly_Software2/devel:/opt/ros/noetic', 'SSH_CONNECTION': '10.200.1.168 55668 10.200.2.125 22', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/fast/Rofly_Software2/devel/lib/python3/dist-packages:/opt/ros/noetic/lib/python3/dist-packages', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'USER': 'fast', 'ROS_HOME': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros', 'SHLVL': '2', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'ROS_MASTER_URI': 'http://127.0.0.1:21457', 'MPLCONFIGDIR': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/mpl', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'XDG_SESSION_ID': '18', 'PYTHONDONTWRITEBYTECODE': '1', 'LD_LIBRARY_PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/home/fast/LJT_software/devel/lib:/home/fast/Rofly_Software2/devel/lib:/opt/ros/noetic/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib', 'XDG_RUNTIME_DIR': '/run/user/1000', 'ARCHDIR': 'LinuxARM', 'SSH_CLIENT': '10.200.1.168 55668 22', 'EUSDIR': '/opt/ros/noetic/share/euslisp/jskeus/eus/', 'LC_TIME': 'zh_CN.UTF-8', 'PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_ROOT': '/opt/ros/noetic/share/ros', 'ROS_DISTRO': 'noetic', 'LC_NUMERIC': 'zh_CN.UTF-8', 'OLDPWD': '/home/fast/LJT_software', '_': '/usr/bin/timeout', 'ROS_LOG_FILENAME': '/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log/097877d4-fec7-11f1-9ba0-832a09dac024/roslaunch-fast-20268.log'}]
+[roslaunch][INFO] 2026-12-23 19:50:30,617: process[traj_server_node-1]: args[['/home/fast/Rofly_Software2/devel/lib/gcopter/traj_server_node', '/position_cmd:=/setpoints_cmd', '~traj:=/planning/traj', '~odom:=/Odometry_imu', '__name:=traj_server_node']]
+[roslaunch][INFO] 2026-12-23 19:50:30,617: ... created process [traj_server_node-1]
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,617: ProcessMonitor.register[traj_server_node-1]
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,617: ProcessMonitor.register[traj_server_node-1] complete
+[roslaunch][INFO] 2026-12-23 19:50:30,618: ... registered process [traj_server_node-1]
+[roslaunch][INFO] 2026-12-23 19:50:30,618: process[traj_server_node-1]: starting os process
+[roslaunch][INFO] 2026-12-23 19:50:30,618: process[traj_server_node-1]: start w/ args [['/home/fast/Rofly_Software2/devel/lib/gcopter/traj_server_node', '/position_cmd:=/setpoints_cmd', '~traj:=/planning/traj', '~odom:=/Odometry_imu', '__name:=traj_server_node', '__log:=/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log/097877d4-fec7-11f1-9ba0-832a09dac024/traj_server_node-1.log']]
+[roslaunch][INFO] 2026-12-23 19:50:30,619: process[traj_server_node-1]: cwd will be [/home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros]
+[roslaunch][INFO] 2026-12-23 19:50:30,629: process[traj_server_node-1]: started with pid [20360]
+[roslaunch][INFO] 2026-12-23 19:50:30,630: ... successfully launched [traj_server_node-1]
+[roslaunch][INFO] 2026-12-23 19:50:30,630: ... launch_nodes complete
+[roslaunch.pmon][INFO] 2026-12-23 19:50:30,630: registrations completed <ProcessMonitor(ProcessMonitor-1, started daemon 281473539391968)>
+[roslaunch.parent][INFO] 2026-12-23 19:50:30,631: ... roslaunch parent running, waiting for process exit
+[roslaunch][INFO] 2026-12-23 19:50:30,631: spin
+[roslaunch.pmon][INFO] 2026-12-23 19:51:13,753: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, started daemon 281473539391968)>
+[roslaunch.pmon][INFO] 2026-12-23 19:51:13,809: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 281473539391968)>
+[roslaunch.pmon][INFO] 2026-12-23 19:51:13,810: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 281473539391968)>: remaining procs are [<roslaunch.nodeprocess.LocalProcess object at 0xffffaa5b4bb0>]
+[roslaunch.pmon][INFO] 2026-12-23 19:51:13,813: ProcessMonitor exit: killing traj_server_node-1
+[roslaunch][INFO] 2026-12-23 19:51:13,814: [traj_server_node-1] killing on exit
+[roslaunch][INFO] 2026-12-23 19:51:13,817: process[traj_server_node-1]: killing os process with pid[20360] pgid[20360]
+[roslaunch][INFO] 2026-12-23 19:51:13,817: [traj_server_node-1] sending SIGINT to pgid [20360]
+[roslaunch][INFO] 2026-12-23 19:51:13,817: [traj_server_node-1] sent SIGINT to pgid [20360]
+[roslaunch][INFO] 2026-12-23 19:51:14,219: process[traj_server_node-1]: SIGINT killed with return value 0
+[roslaunch.pmon][INFO] 2026-12-23 19:51:14,219: ProcessMonitor exit: cleaning up data structures and signals
+[roslaunch.pmon][INFO] 2026-12-23 19:51:14,220: ProcessMonitor exit: pmon has shutdown
+[roslaunch][INFO] 2026-12-23 19:51:14,220: process monitor is done spinning, initiating full shutdown
+[roslaunch][INFO] 2026-12-23 19:51:14,220: runner.stop()
+[roslaunch][INFO] 2026-12-23 19:51:14,220: shutting down processing monitor...
+[roslaunch][INFO] 2026-12-23 19:51:14,221: shutting down processing monitor <ProcessMonitor(ProcessMonitor-1, stopped daemon 281473539391968)>
+[roslaunch.pmon][INFO] 2026-12-23 19:51:14,221: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 281473539391968)>
+[roslaunch][INFO] 2026-12-23 19:51:14,221: ... shutting down processing monitor complete
+[roslaunch][INFO] 2026-12-23 19:51:14,221: done
+[roslaunch.pmon][INFO] 2026-12-23 19:51:14,221: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 281473539391968)>
+[rospy.core][INFO] 2026-12-23 19:51:14,221: signal_shutdown [atexit]

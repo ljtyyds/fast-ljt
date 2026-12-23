@@ -1,0 +1,20 @@
+[rospy.client][INFO] 2026-12-23 19:39:53,513: init_node, name[/tobe_grid], pid[11204]
+[xmlrpc][INFO] 2026-12-23 19:39:53,515: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:39:53,517: Started XML-RPC server [http://127.0.0.1:33701/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:39:53,518: _ready: http://127.0.0.1:33701/
+[rospy.init][INFO] 2026-12-23 19:39:53,520: ROS Slave URI: [http://127.0.0.1:33701/]
+[rospy.registration][INFO] 2026-12-23 19:39:53,525: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:39:53,526: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 19:39:53,621: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:39:53,653: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:39:53,758: topic[/cloud_registered] adding connection to [http://127.0.0.1:36705/], count 0
+[rospy.internal][INFO] 2026-12-23 19:39:53,781: topic[/Odometry_imu] adding connection to [http://127.0.0.1:33619/], count 0
+[rospy.internal][INFO] 2026-12-23 19:39:53,837: topic[/tobe_grid/grid_map/mapodom] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 2026-12-23 19:39:54,595: topic[/tobe_grid/grid_map/mapodom] adding connection to [/global_planning_node], count 1
+[rospy.core][INFO] 2026-12-23 19:40:00,336: signal_shutdown [signal-2]
+[rospy.internal][INFO] 2026-12-23 19:40:00,343: topic[/tobe_grid/grid_map/mapodom] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 2026-12-23 19:40:00,343: topic[/tobe_grid/grid_map/mapodom] removing connection to /global_planning_node
+[rospy.internal][INFO] 2026-12-23 19:40:00,344: topic[/cloud_registered] removing connection to http://127.0.0.1:36705/
+[rospy.internal][INFO] 2026-12-23 19:40:00,344: topic[/Odometry_imu] removing connection to http://127.0.0.1:33619/
+[rospy.impl.masterslave][INFO] 2026-12-23 19:40:00,344: signal-2
+[rospy.core][INFO] 2026-12-23 19:40:00,939: signal_shutdown [atexit]

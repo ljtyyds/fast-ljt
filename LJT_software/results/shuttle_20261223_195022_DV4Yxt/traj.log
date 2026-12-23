@@ -1,0 +1,26 @@
+[33m[WARN] [1798026630.898215480]: [Traj server]: ready.[0m
+... logging to /home/fast/LJT_software/results/shuttle_20261223_195022_DV4Yxt/ros/log/097877d4-fec7-11f1-9ba0-832a09dac024/roslaunch-fast-20268.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/gcopter/launch/traj.launch
+[1mstarted roslaunch server http://127.0.0.1:43333/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    traj_server_node (gcopter/traj_server_node)
+
+[1mROS_MASTER_URI=http://127.0.0.1:21457[0m
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/gcopter/launch/traj.launch http://127.0.0.1:21457
+[1mprocess[traj_server_node-1]: started with pid [20360][0m
+[traj_server_node-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

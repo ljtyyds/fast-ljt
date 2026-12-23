@@ -1,0 +1,6 @@
+energyWeights:   1   1   1 0.3
+maxVelMag: 1
+xyz: 100 100 100
+origin_xyz: 60 60 60
+offset_odom2pos: 5 5 5
+[FSM]From INIT To IDLE

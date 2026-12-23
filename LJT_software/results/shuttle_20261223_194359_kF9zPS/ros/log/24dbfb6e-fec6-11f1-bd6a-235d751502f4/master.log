@@ -1,0 +1,435 @@
+[rosmaster.main][INFO] 2026-12-23 19:44:01,333: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 2026-12-23 19:44:01,333: Starting ROS Master Node
+[xmlrpc][INFO] 2026-12-23 19:44:01,336: XML-RPC server binding to 127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:44:01,337: Started XML-RPC server [http://127.0.0.1:21457/]
+[rosmaster.master][INFO] 2026-12-23 19:44:01,337: Master initialized: port[21457], uri[http://127.0.0.1:21457/]
+[xmlrpc][INFO] 2026-12-23 19:44:01,337: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 2026-12-23 19:44:01,471: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:01,474: +PARAM [/roslaunch/uris/host_127_0_0_1__43003] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:01,716: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:01,717: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:01,725: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:01,728: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:01,732: +PUB [/rosout_agg] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:01,737: +SUB [/rosout] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:02,769: +SERVICE [/test_goal_shuttle/get_loggers] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:02,776: +SERVICE [/test_goal_shuttle/set_logger_level] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,014: +SUB [/Odometry_imu] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,020: +SUB [/mavros/state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,026: +SUB [/ctrl_state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,032: +SUB [/planner_state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,039: +SUB [/error_occurred] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:03,046: +SUB [/tobe_grid/grid_map/mapodom] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,352: +SERVICE [/tobe_grid/get_loggers] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,355: +SERVICE [/tobe_grid/set_logger_level] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,364: +SUB [/cloud_registered] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,369: +SUB [/Odometry_imu] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,374: +PUB [/tobe_grid/grid_map/mapodom] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,425: +SERVICE [/laserMapping/get_loggers] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,430: +SERVICE [/laserMapping/set_logger_level] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,440: +PUB [/Odometry] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,444: +PUB [/cloud_registered] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,450: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:39061/ ['http://127.0.0.1:34055/']
+[rosmaster.master][INFO] 2026-12-23 19:44:05,459: publisherUpdate[/cloud_registered] -> http://127.0.0.1:34055/ ['http://127.0.0.1:39387/']
+[rosmaster.master][INFO] 2026-12-23 19:44:05,479: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:39061/ ['http://127.0.0.1:34055/']: sec=0.03, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:05,501: publisherUpdate[/cloud_registered] -> http://127.0.0.1:34055/ ['http://127.0.0.1:39387/']: sec=0.04, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:05,583: +SERVICE [/odom_frequency_conversion/get_loggers] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,589: +SERVICE [/odom_frequency_conversion/set_logger_level] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,600: +SUB [/Odometry] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,614: +SUB [/mavros/setpoint_raw/local] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,622: +PUB [/Odometry_imu] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,664: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39061/ ['http://127.0.0.1:36145/']
+[rosmaster.master][INFO] 2026-12-23 19:44:05,680: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:34055/ ['http://127.0.0.1:36145/']
+[rosmaster.master][INFO] 2026-12-23 19:44:05,689: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39061/ ['http://127.0.0.1:36145/']: sec=0.02, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:05,701: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:34055/ ['http://127.0.0.1:36145/']: sec=0.02, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:05,711: +SERVICE [/mavros/get_loggers] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,724: +SERVICE [/mavros/set_logger_level] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,736: +PUB [/mavros/state] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,741: +PUB [/move_base_simple/goal] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,754: +SUB [/mavros/setpoint_raw/local] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:05,790: publisherUpdate[/mavros/state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39057/']
+[rosmaster.master][INFO] 2026-12-23 19:44:05,794: publisherUpdate[/mavros/state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39057/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:06,052: +PARAM [/roslaunch/uris/host_127_0_0_1__34333] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,092: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,097: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,514: +PUB [/rosout] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,515: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/']
+[rosmaster.master][INFO] 2026-12-23 19:44:06,520: +SERVICE [/traj_server_node/get_loggers] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,522: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:06,535: +SERVICE [/traj_server_node/set_logger_level] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,559: +SUB [/planning/traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,572: +SUB [/Odometry_imu] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,573: +PUB [/setpoints_cmd] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,575: +PUB [/traj_server_node/cmd_pos] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,576: +PUB [/traj_server_node/real_traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,578: +PUB [/traj_server_node/cmd_traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,580: +PUB [/traj_server_node/traj_pva_yaw] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:06,589: +CACHEDPARAM [/rosout_disable_topics_generation] by /traj_server_node
+[rosmaster.master][INFO] 2026-12-23 19:44:06,710: +PARAM [/roslaunch/uris/host_127_0_0_1__42877] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,765: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,765: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,880: +PARAM [/roslaunch/uris/host_127_0_0_1__39063] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,905: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,906: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,907: +PARAM [/goal_rc_node/max_step] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,908: +PARAM [/goal_rc_node/deadband] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,909: +PARAM [/goal_rc_node/goal_duration] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,910: +PARAM [/goal_rc_node/low_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,910: +PARAM [/goal_rc_node/mid_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,911: +PARAM [/goal_rc_node/high_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,911: +PARAM [/goal_rc_node/low_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,911: +PARAM [/goal_rc_node/mid_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:06,911: +PARAM [/goal_rc_node/high_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,095: +PUB [/rosout] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,096: +PARAM [/roslaunch/uris/host_127_0_0_1__34847] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,097: +SERVICE [/posctrl_node/get_loggers] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,103: +SERVICE [/posctrl_node/set_logger_level] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,106: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,110: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,118: +SUB [/mavros/state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,135: +SUB [/Odometry_imu] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,153: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,154: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,154: +PARAM [/global_planning_node/MapTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,154: +PARAM [/global_planning_node/MapOdomTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,154: +PARAM [/global_planning_node/OdomTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,154: +PARAM [/global_planning_node/TargetTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/FromOdomTargetTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/StateTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/ErrorTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/LoopRate] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/DilateRadius] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/VoxelWidth] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,155: +PARAM [/global_planning_node/MapBound] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/TimeoutRRT] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/MaxVelMag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/MaxBdrMag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/MaxTiltAngle] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/MinThrust] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/MaxThrust] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/VehicleMass] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/GravAcc] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/HorizDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,156: +PARAM [/global_planning_node/VertDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/ParasDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/SpeedEps] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/WeightT] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/ChiVec] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/EnergyWeights] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/SmoothingEps] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/IntegralIntervs] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/RelCostTol] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/GoalTol] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,157: +PARAM [/global_planning_node/ExtandBoundaryDis] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,158: +PARAM [/global_planning_node/MaxReplanTime] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,171: +PARAM [/global_planning_node/TrajCheckTime] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,171: +SUB [/setpoints_cmd] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,172: +PARAM [/global_planning_node/RRT_Star/steer_length] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,179: +PUB [/mavros/setpoint_raw/local] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,184: +PUB [/ctrl_state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,181: +PARAM [/global_planning_node/RRT_Star/search_radius] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,185: +PARAM [/global_planning_node/RRT_Star/search_time] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,185: +PARAM [/global_planning_node/RRT_Star/max_tree_node_nums] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,185: +PARAM [/global_planning_node/RRT_Star/use_informed_sampling] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,186: +PARAM [/global_planning_node/RRT_Star/use_GUILD_sampling] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:07,211: +SUB [/planner_state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,211: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:36145/ ['http://127.0.0.1:38319/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,222: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:39057/ ['http://127.0.0.1:38319/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,225: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:36145/ ['http://127.0.0.1:38319/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,225: publisherUpdate[/ctrl_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:38319/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,230: publisherUpdate[/ctrl_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:38319/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,236: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:39057/ ['http://127.0.0.1:38319/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,271: +PUB [/rosout] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,273: +SERVICE [/goal_rc_node/get_loggers] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,275: +SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,291: +PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,292: +PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,294: +PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,295: +PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,300: +SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,318: +SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,323: +SUB [/mavros/state] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,331: +SUB [/planner_state] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,332: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:34081/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,334: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:34081/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,595: +PUB [/rosout] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,597: +SERVICE [/global_planning_node/get_loggers] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,604: +SERVICE [/global_planning_node/set_logger_level] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,639: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:34081/', 'http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,645: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:34081/', 'http://127.0.0.1:43803/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,799: +PUB [/visualizer/route] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,802: +PUB [/visualizer/waypoints] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,803: +PUB [/visualizer/trajectory] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,808: +PUB [/visualizer/mesh] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,813: +PUB [/visualizer/edge] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,816: +PUB [/visualizer/spheres] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,819: +PUB [/visualizer/speed] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,821: +PUB [/visualizer/total_thrust] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,823: +PUB [/visualizer/tilt_angle] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,825: +PUB [/visualizer/body_rate] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,828: +PUB [/visualizer/start_final_node] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,856: +SUB [/tobe_grid/grid_map/mapodom] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,905: +SUB [/Odometry_imu] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,923: +SUB [/move_base_simple/goal] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,939: +SUB [/move_base_simple/from_odom_goal] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,943: +PUB [/global_planning_node/surface] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,945: +PUB [/planning/traj] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,946: publisherUpdate[/planning/traj] -> http://127.0.0.1:39913/ ['http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,952: publisherUpdate[/planning/traj] -> http://127.0.0.1:39913/ ['http://127.0.0.1:43803/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,956: +PUB [/planner_state] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,958: publisherUpdate[/planner_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:07,964: +PUB [/error_occurred] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:07,997: publisherUpdate[/planner_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:43803/']: sec=0.02, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:07,999: publisherUpdate[/planner_state] -> http://127.0.0.1:38319/ ['http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:08,001: publisherUpdate[/planner_state] -> http://127.0.0.1:38319/ ['http://127.0.0.1:43803/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:08,002: publisherUpdate[/planner_state] -> http://127.0.0.1:34081/ ['http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:08,004: publisherUpdate[/planner_state] -> http://127.0.0.1:34081/ ['http://127.0.0.1:43803/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:08,004: publisherUpdate[/error_occurred] -> http://127.0.0.1:39061/ ['http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:08,021: publisherUpdate[/error_occurred] -> http://127.0.0.1:39061/ ['http://127.0.0.1:43803/']: sec=0.02, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:08,095: +CACHEDPARAM [/rosout_disable_topics_generation] by /global_planning_node
+[rosmaster.master][INFO] 2026-12-23 19:44:08,112: +CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.master][INFO] 2026-12-23 19:44:08,355: +CACHEDPARAM [/rosout_disable_topics_generation] by /posctrl_node
+[rosmaster.master][INFO] 2026-12-23 19:44:08,527: +CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 2026-12-23 19:44:08,829: -PUB [/rosout] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,833: -PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,836: -PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,844: -PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,847: -PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,848: -SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,853: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:43803/']
+[rosmaster.master][INFO] 2026-12-23 19:44:08,855: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:43803/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:08,856: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/']
+[rosmaster.master][INFO] 2026-12-23 19:44:08,859: -SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,860: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:08,874: -SUB [/mavros/state] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,881: -SUB [/planner_state] /goal_rc_node http://127.0.0.1:34081/
+[rosmaster.master][INFO] 2026-12-23 19:44:08,889: -SERVICE [/goal_rc_node/get_loggers] /goal_rc_node rosrpc://127.0.0.1:34969
+[rosmaster.master][INFO] 2026-12-23 19:44:08,895: -SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node rosrpc://127.0.0.1:34969
+[rosmaster.master][INFO] 2026-12-23 19:44:08,909: -CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 2026-12-23 19:44:11,075: +SERVICE [/ljt_fake_competitor/get_loggers] /ljt_fake_competitor http://127.0.0.1:34523/
+[rosmaster.master][INFO] 2026-12-23 19:44:11,082: +SERVICE [/ljt_fake_competitor/set_logger_level] /ljt_fake_competitor http://127.0.0.1:34523/
+[rosmaster.master][INFO] 2026-12-23 19:44:11,088: +PUB [/move_base_simple/goal] /ljt_fake_competitor http://127.0.0.1:34523/
+[rosmaster.master][INFO] 2026-12-23 19:44:11,130: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:34523/']
+[rosmaster.master][INFO] 2026-12-23 19:44:11,143: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:34523/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:11,181: -PUB [/move_base_simple/goal] /ljt_fake_competitor http://127.0.0.1:34523/
+[rosmaster.master][INFO] 2026-12-23 19:44:11,181: -SERVICE [/ljt_fake_competitor/get_loggers] /ljt_fake_competitor rosrpc://127.0.0.1:45695
+[rosmaster.master][INFO] 2026-12-23 19:44:11,181: -SERVICE [/ljt_fake_competitor/set_logger_level] /ljt_fake_competitor rosrpc://127.0.0.1:45695
+[rosmaster.master][INFO] 2026-12-23 19:44:11,244: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/']
+[rosmaster.master][INFO] 2026-12-23 19:44:11,245: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:11,811: +PARAM [/roslaunch/uris/host_127_0_0_1__43815] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,857: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,857: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/MapTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/MapOdomTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/OdomTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/TargetTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/FromOdomTargetTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/StateTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/ErrorTopic] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,858: +PARAM [/global_planning_node/LoopRate] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/DilateRadius] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/VoxelWidth] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MapBound] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/TimeoutRRT] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MaxVelMag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MaxBdrMag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MaxTiltAngle] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MinThrust] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,859: +PARAM [/global_planning_node/MaxThrust] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/VehicleMass] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/GravAcc] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/HorizDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/VertDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/ParasDrag] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/SpeedEps] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/WeightT] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/ChiVec] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,860: +PARAM [/global_planning_node/EnergyWeights] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/SmoothingEps] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/IntegralIntervs] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/RelCostTol] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/GoalTol] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/ExtandBoundaryDis] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/MaxReplanTime] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/TrajCheckTime] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/RRT_Star/steer_length] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/RRT_Star/search_radius] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,861: +PARAM [/global_planning_node/RRT_Star/search_time] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,862: +PARAM [/global_planning_node/RRT_Star/max_tree_node_nums] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,862: +PARAM [/global_planning_node/RRT_Star/use_informed_sampling] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:11,862: +PARAM [/global_planning_node/RRT_Star/use_GUILD_sampling] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 19:44:12,075: +SUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,133: +PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,137: +PUB [/cur_tar_pt] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,140: +PUB [/preview_goal_marker] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,166: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:39061/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,172: +PUB [/rosout] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,173: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:43803/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:39061/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,174: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:39061/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,177: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39057/', 'http://127.0.0.1:39061/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,179: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,182: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:39913/', 'http://127.0.0.1:38319/', 'http://127.0.0.1:42075/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,195: +SERVICE [/global_planning_node/get_loggers] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,213: +SERVICE [/global_planning_node/set_logger_level] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,283: -PUB [/rosout] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,287: -PUB [/visualizer/route] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,288: -PUB [/visualizer/waypoints] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,289: -PUB [/visualizer/trajectory] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,293: -PUB [/visualizer/mesh] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,295: -PUB [/visualizer/edge] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,296: -PUB [/visualizer/spheres] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,299: -PUB [/visualizer/speed] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,300: -PUB [/visualizer/total_thrust] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,301: -PUB [/visualizer/tilt_angle] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,305: -PUB [/visualizer/body_rate] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,307: -PUB [/visualizer/start_final_node] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,313: -PUB [/global_planning_node/surface] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,319: -PUB [/planning/traj] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,323: -PUB [/planner_state] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,330: -PUB [/error_occurred] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,335: -SUB [/tobe_grid/grid_map/mapodom] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,341: -SUB [/Odometry_imu] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,351: +PUB [/visualizer/route] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,352: -SUB [/move_base_simple/goal] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,353: +PUB [/visualizer/waypoints] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,354: -SUB [/move_base_simple/from_odom_goal] /global_planning_node http://127.0.0.1:43803/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,355: -SERVICE [/global_planning_node/get_loggers] /global_planning_node rosrpc://127.0.0.1:44415
+[rosmaster.master][INFO] 2026-12-23 19:44:12,356: +PUB [/visualizer/trajectory] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,357: -SERVICE [/global_planning_node/set_logger_level] /global_planning_node rosrpc://127.0.0.1:44415
+[rosmaster.master][INFO] 2026-12-23 19:44:12,358: +PUB [/visualizer/mesh] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,359: -CACHEDPARAM [/rosout_disable_topics_generation] by /global_planning_node
+[rosmaster.master][INFO] 2026-12-23 19:44:12,360: +PUB [/visualizer/edge] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,361: +PUB [/visualizer/spheres] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,362: +PUB [/visualizer/speed] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,363: +PUB [/visualizer/total_thrust] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,364: +PUB [/visualizer/tilt_angle] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,365: +PUB [/visualizer/body_rate] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,369: +PUB [/visualizer/start_final_node] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,381: +SUB [/tobe_grid/grid_map/mapodom] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,399: +SUB [/Odometry_imu] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,438: +SUB [/move_base_simple/goal] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,451: +SUB [/move_base_simple/from_odom_goal] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,453: +PUB [/global_planning_node/surface] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,456: +PUB [/planning/traj] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,460: +PUB [/planner_state] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,462: +PUB [/error_occurred] /global_planning_node http://127.0.0.1:42075/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,482: publisherUpdate[/planning/traj] -> http://127.0.0.1:39913/ ['http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,487: publisherUpdate[/planner_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,504: publisherUpdate[/planning/traj] -> http://127.0.0.1:39913/ ['http://127.0.0.1:42075/']: sec=0.02, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,500: publisherUpdate[/planner_state] -> http://127.0.0.1:38319/ ['http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,506: publisherUpdate[/planner_state] -> http://127.0.0.1:39061/ ['http://127.0.0.1:42075/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,507: publisherUpdate[/error_occurred] -> http://127.0.0.1:39061/ ['http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,508: publisherUpdate[/planner_state] -> http://127.0.0.1:38319/ ['http://127.0.0.1:42075/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,516: publisherUpdate[/error_occurred] -> http://127.0.0.1:39061/ ['http://127.0.0.1:42075/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,535: +CACHEDPARAM [/rosout_disable_topics_generation] by /global_planning_node
+[rosmaster.master][INFO] 2026-12-23 19:44:12,667: -SUB [/mavros/setpoint_raw/local] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,667: -PUB [/mavros/state] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,668: -PUB [/move_base_simple/goal] /mavros http://127.0.0.1:39057/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,668: -SERVICE [/mavros/get_loggers] /mavros rosrpc://127.0.0.1:35969
+[rosmaster.master][INFO] 2026-12-23 19:44:12,668: -SERVICE [/mavros/set_logger_level] /mavros rosrpc://127.0.0.1:35969
+[rosmaster.master][INFO] 2026-12-23 19:44:12,670: -SUB [/cloud_registered] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,670: -SUB [/Odometry_imu] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,671: -PUB [/tobe_grid/grid_map/mapodom] /tobe_grid http://127.0.0.1:34055/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,671: -SERVICE [/tobe_grid/get_loggers] /tobe_grid rosrpc://127.0.0.1:41531
+[rosmaster.master][INFO] 2026-12-23 19:44:12,673: -SERVICE [/tobe_grid/set_logger_level] /tobe_grid rosrpc://127.0.0.1:41531
+[rosmaster.master][INFO] 2026-12-23 19:44:12,674: -PUB [/Odometry] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,674: -PUB [/cloud_registered] /laserMapping http://127.0.0.1:39387/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,674: -SERVICE [/laserMapping/get_loggers] /laserMapping rosrpc://127.0.0.1:34041
+[rosmaster.master][INFO] 2026-12-23 19:44:12,674: -SERVICE [/laserMapping/set_logger_level] /laserMapping rosrpc://127.0.0.1:34041
+[rosmaster.master][INFO] 2026-12-23 19:44:12,675: -SUB [/Odometry] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,675: -SUB [/mavros/setpoint_raw/local] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,675: -PUB [/Odometry_imu] /odom_frequency_conversion http://127.0.0.1:36145/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,675: -SERVICE [/odom_frequency_conversion/get_loggers] /odom_frequency_conversion rosrpc://127.0.0.1:36839
+[rosmaster.master][INFO] 2026-12-23 19:44:12,675: -SERVICE [/odom_frequency_conversion/set_logger_level] /odom_frequency_conversion rosrpc://127.0.0.1:36839
+[rosmaster.master][INFO] 2026-12-23 19:44:12,705: publisherUpdate[/mavros/state] -> http://127.0.0.1:39061/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,709: publisherUpdate[/mavros/state] -> http://127.0.0.1:39061/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,709: publisherUpdate[/mavros/state] -> http://127.0.0.1:38319/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,712: publisherUpdate[/mavros/state] -> http://127.0.0.1:38319/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,712: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39061/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,716: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:39061/ ['http://127.0.0.1:39061/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,716: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:42075/ ['http://127.0.0.1:39061/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,717: publisherUpdate[/Odometry] -> http://127.0.0.1:36145/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,719: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:42075/ ['http://127.0.0.1:39061/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,719: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:42075/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,716: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:39061/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,721: publisherUpdate[/Odometry] -> http://127.0.0.1:36145/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,723: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39913/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,725: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39913/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,726: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38319/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,722: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:42075/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,727: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:42075/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,728: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:42075/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,730: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38319/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,731: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:39061/ []: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,732: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39061/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,734: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:39061/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,825: -PUB [/rosout] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,828: -PUB [/setpoints_cmd] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,829: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:38319/', 'http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,831: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38319/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,833: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:38319/', 'http://127.0.0.1:42075/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,829: -PUB [/traj_server_node/cmd_pos] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,833: -PUB [/rosout] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,835: -PUB [/traj_server_node/real_traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,835: -PUB [/mavros/setpoint_raw/local] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,836: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:42075/']
+[rosmaster.master][INFO] 2026-12-23 19:44:12,838: publisherUpdate[/rosout] -> http://127.0.0.1:42519/ ['http://127.0.0.1:42075/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,839: -PUB [/ctrl_state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,841: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38319/ []: sec=0.01, exception=<Fault -1: 'publisherUpdate: unknown method name'>
+[rosmaster.master][INFO] 2026-12-23 19:44:12,843: -PUB [/traj_server_node/cmd_traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,845: -SUB [/mavros/state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.threadpool][ERROR] 2026-12-23 19:44:12,849: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/threadpool.py", line 218, in run
+    result = cmd(*args)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/master_api.py", line 210, in publisher_update_task
+    ret = xmlrpcapi(api).publisherUpdate('/master', topic, pub_uris)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1109, in __call__
+    return self.__send(self.__name, args)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1450, in __request
+    response = self.__transport.request(
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1153, in request
+    return self.single_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1169, in single_request
+    return self.parse_response(resp)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1341, in parse_response
+    return u.close()
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 655, in close
+    raise Fault(**self._stack[0])
+xmlrpc.client.Fault: <Fault -1: 'publisherUpdate: unknown method name'>
+
+[rosmaster.master][INFO] 2026-12-23 19:44:12,850: publisherUpdate[/ctrl_state] -> http://127.0.0.1:39061/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:12,852: publisherUpdate[/ctrl_state] -> http://127.0.0.1:39061/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:12,852: -PUB [/traj_server_node/traj_pva_yaw] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,854: -SUB [/planning/traj] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,855: -SUB [/Odometry_imu] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,856: -SUB [/Odometry_imu] /traj_server_node http://127.0.0.1:39913/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,857: -SUB [/setpoints_cmd] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,857: -SERVICE [/traj_server_node/get_loggers] /traj_server_node rosrpc://127.0.0.1:55791
+[rosmaster.master][INFO] 2026-12-23 19:44:12,859: -SUB [/planner_state] /posctrl_node http://127.0.0.1:38319/
+[rosmaster.master][INFO] 2026-12-23 19:44:12,859: -SERVICE [/traj_server_node/set_logger_level] /traj_server_node rosrpc://127.0.0.1:55791
+[rosmaster.master][INFO] 2026-12-23 19:44:12,861: -SERVICE [/posctrl_node/get_loggers] /posctrl_node rosrpc://127.0.0.1:42549
+[rosmaster.master][INFO] 2026-12-23 19:44:12,862: -CACHEDPARAM [/rosout_disable_topics_generation] by /traj_server_node
+[rosmaster.master][INFO] 2026-12-23 19:44:12,863: -SERVICE [/posctrl_node/set_logger_level] /posctrl_node rosrpc://127.0.0.1:42549
+[rosmaster.master][INFO] 2026-12-23 19:44:12,864: -CACHEDPARAM [/rosout_disable_topics_generation] by /posctrl_node
+[rosmaster.master][INFO] 2026-12-23 19:44:14,486: -SUB [/Odometry_imu] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,487: -SUB [/mavros/state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,487: -SUB [/ctrl_state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -SUB [/planner_state] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -SUB [/error_occurred] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -SUB [/tobe_grid/grid_map/mapodom] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -SUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -PUB [/cur_tar_pt] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,488: -PUB [/preview_goal_marker] /test_goal_shuttle http://127.0.0.1:39061/
+[rosmaster.master][INFO] 2026-12-23 19:44:14,489: -SERVICE [/test_goal_shuttle/get_loggers] /test_goal_shuttle rosrpc://127.0.0.1:37991
+[rosmaster.master][INFO] 2026-12-23 19:44:14,489: -SERVICE [/test_goal_shuttle/set_logger_level] /test_goal_shuttle rosrpc://127.0.0.1:37991
+[rosmaster.master][INFO] 2026-12-23 19:44:14,544: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:42075/ []
+[rosmaster.master][INFO] 2026-12-23 19:44:14,546: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:42075/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 19:44:15,748: -PUB [/rosout_agg] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:15,752: -SUB [/rosout] /rosout http://127.0.0.1:42519/
+[rosmaster.master][INFO] 2026-12-23 19:44:15,755: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:53461
+[rosmaster.master][INFO] 2026-12-23 19:44:15,765: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:53461
+[rosmaster.master][INFO] 2026-12-23 19:44:15,767: -CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.main][INFO] 2026-12-23 19:44:15,878: keyboard interrupt, will exit
+[rosmaster.main][INFO] 2026-12-23 19:44:15,879: stopping master...
+[rospy.core][INFO] 2026-12-23 19:44:15,879: signal_shutdown [atexit]

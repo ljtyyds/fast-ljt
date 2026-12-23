@@ -1,0 +1,22 @@
+[rospy.client][INFO] 2026-12-23 19:44:05,205: init_node, name[/tobe_grid], pid[14541]
+[xmlrpc][INFO] 2026-12-23 19:44:05,225: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:44:05,226: Started XML-RPC server [http://127.0.0.1:34055/]
+[rospy.init][INFO] 2026-12-23 19:44:05,226: ROS Slave URI: [http://127.0.0.1:34055/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:44:05,229: _ready: http://127.0.0.1:34055/
+[rospy.registration][INFO] 2026-12-23 19:44:05,246: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:44:05,247: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 19:44:05,330: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:44:05,348: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:44:05,540: topic[/cloud_registered] adding connection to [http://127.0.0.1:39387/], count 0
+[rospy.internal][INFO] 2026-12-23 19:44:05,606: topic[/tobe_grid/grid_map/mapodom] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 2026-12-23 19:44:05,721: topic[/Odometry_imu] adding connection to [http://127.0.0.1:36145/], count 0
+[rospy.internal][INFO] 2026-12-23 19:44:08,073: topic[/tobe_grid/grid_map/mapodom] adding connection to [/global_planning_node], count 1
+[rospy.internal][INFO] 2026-12-23 19:44:12,392: topic[/tobe_grid/grid_map/mapodom] removing connection to /global_planning_node
+[rospy.internal][INFO] 2026-12-23 19:44:12,608: topic[/tobe_grid/grid_map/mapodom] adding connection to [/global_planning_node], count 1
+[rospy.core][INFO] 2026-12-23 19:44:12,668: signal_shutdown [signal-2]
+[rospy.internal][INFO] 2026-12-23 19:44:12,678: topic[/cloud_registered] removing connection to http://127.0.0.1:39387/
+[rospy.internal][INFO] 2026-12-23 19:44:12,679: topic[/Odometry_imu] removing connection to http://127.0.0.1:36145/
+[rospy.internal][INFO] 2026-12-23 19:44:12,680: topic[/tobe_grid/grid_map/mapodom] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 2026-12-23 19:44:12,681: topic[/tobe_grid/grid_map/mapodom] removing connection to /global_planning_node
+[rospy.impl.masterslave][INFO] 2026-12-23 19:44:12,681: signal-2
+[rospy.core][INFO] 2026-12-23 19:44:13,276: signal_shutdown [atexit]

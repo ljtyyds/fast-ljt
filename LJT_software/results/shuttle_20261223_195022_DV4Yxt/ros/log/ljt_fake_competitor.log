@@ -1,0 +1,12 @@
+[rospy.client][INFO] 2026-12-23 19:50:37,293: init_node, name[/ljt_fake_competitor], pid[20550]
+[xmlrpc][INFO] 2026-12-23 19:50:37,294: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:50:37,295: Started XML-RPC server [http://127.0.0.1:45033/]
+[rospy.init][INFO] 2026-12-23 19:50:37,295: ROS Slave URI: [http://127.0.0.1:45033/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:50:37,295: _ready: http://127.0.0.1:45033/
+[xmlrpc][INFO] 2026-12-23 19:50:37,314: xml rpc node: starting XML-RPC server
+[rospy.registration][INFO] 2026-12-23 19:50:37,317: Registering with master node http://127.0.0.1:21457
+[rospy.init][INFO] 2026-12-23 19:50:37,399: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:50:37,420: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.core][INFO] 2026-12-23 19:50:37,473: signal_shutdown [signal-2]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:50:37,477: signal-2
+[rospy.core][INFO] 2026-12-23 19:50:38,075: signal_shutdown [atexit]

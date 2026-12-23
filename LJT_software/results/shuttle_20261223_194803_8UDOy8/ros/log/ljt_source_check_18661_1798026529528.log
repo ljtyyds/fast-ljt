@@ -1,0 +1,28 @@
+[rospy.client][INFO] 2026-12-23 19:48:49,734: init_node, name[/ljt_source_check_18661_1798026529528], pid[18661]
+[xmlrpc][INFO] 2026-12-23 19:48:49,751: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:48:49,752: Started XML-RPC server [http://127.0.0.1:40203/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:48:49,753: _ready: http://127.0.0.1:40203/
+[rospy.init][INFO] 2026-12-23 19:48:49,754: ROS Slave URI: [http://127.0.0.1:40203/]
+[rospy.registration][INFO] 2026-12-23 19:48:49,754: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 19:48:49,754: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 19:48:49,854: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:48:49,866: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:48:49,924: topic[/Odometry_imu] adding connection to [http://127.0.0.1:42503/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:49,946: topic[/mavros/state] adding connection to [http://127.0.0.1:35337/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:49,953: topic[/ctrl_state] adding connection to [http://127.0.0.1:36795/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:49,984: topic[/error_occurred] adding connection to [http://127.0.0.1:36179/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:50,038: topic[/tobe_grid/grid_map/mapodom] adding connection to [http://127.0.0.1:39905/], count 0
+[rospy.internal][INFO] 2026-12-23 19:48:50,040: topic[/planner_state] adding connection to [http://127.0.0.1:36179/], count 0
+[rospy.core][INFO] 2026-12-23 19:48:52,783: signal_shutdown [atexit]
+[rospy.internal][INFO] 2026-12-23 19:48:52,807: topic[/Odometry_imu] removing connection to http://127.0.0.1:42503/
+[rospy.internal][INFO] 2026-12-23 19:48:52,807: topic[/Odometry_imu] removing connection to http://127.0.0.1:42503/
+[rospy.internal][INFO] 2026-12-23 19:48:52,809: topic[/mavros/state] removing connection to http://127.0.0.1:35337/
+[rospy.internal][INFO] 2026-12-23 19:48:52,818: topic[/mavros/state] removing connection to http://127.0.0.1:35337/
+[rospy.internal][INFO] 2026-12-23 19:48:52,821: topic[/ctrl_state] removing connection to http://127.0.0.1:36795/
+[rospy.internal][INFO] 2026-12-23 19:48:52,828: topic[/ctrl_state] removing connection to http://127.0.0.1:36795/
+[rospy.internal][INFO] 2026-12-23 19:48:52,836: topic[/planner_state] removing connection to http://127.0.0.1:36179/
+[rospy.internal][INFO] 2026-12-23 19:48:52,838: topic[/error_occurred] removing connection to http://127.0.0.1:36179/
+[rospy.internal][INFO] 2026-12-23 19:48:52,838: topic[/error_occurred] removing connection to http://127.0.0.1:36179/
+[rospy.internal][INFO] 2026-12-23 19:48:52,839: topic[/tobe_grid/grid_map/mapodom] removing connection to http://127.0.0.1:39905/
+[rospy.internal][INFO] 2026-12-23 19:48:52,844: topic[/tobe_grid/grid_map/mapodom] removing connection to http://127.0.0.1:39905/
+[rospy.impl.masterslave][INFO] 2026-12-23 19:48:52,844: atexit

@@ -1,0 +1,25 @@
+... logging to /home/fast/LJT_software/results/shuttle_20261223_194359_kF9zPS/ros/log/24dbfb6e-fec6-11f1-bd6a-235d751502f4/roslaunch-fast-14536.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/posctrl/launch/posctrl.launch
+[1mstarted roslaunch server http://127.0.0.1:42877/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    posctrl_node (posctrl/posctrl_node)
+
+[1mROS_MASTER_URI=http://127.0.0.1:21457[0m
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/posctrl/launch/posctrl.launch http://127.0.0.1:21457
+[1mprocess[posctrl_node-1]: started with pid [14726][0m
+[posctrl_node-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

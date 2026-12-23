@@ -1,0 +1,16 @@
+[rospy.client][INFO] 2026-12-23 19:50:29,497: init_node, name[/laserMapping], pid[20271]
+[xmlrpc][INFO] 2026-12-23 19:50:29,510: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 19:50:29,511: Started XML-RPC server [http://127.0.0.1:34963/]
+[rospy.init][INFO] 2026-12-23 19:50:29,512: ROS Slave URI: [http://127.0.0.1:34963/]
+[rospy.impl.masterslave][INFO] 2026-12-23 19:50:29,512: _ready: http://127.0.0.1:34963/
+[xmlrpc][INFO] 2026-12-23 19:50:29,556: xml rpc node: starting XML-RPC server
+[rospy.registration][INFO] 2026-12-23 19:50:29,557: Registering with master node http://127.0.0.1:21457
+[rospy.init][INFO] 2026-12-23 19:50:29,613: registered with master
+[rospy.simtime][INFO] 2026-12-23 19:50:29,623: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 19:50:29,755: topic[/cloud_registered] adding connection to [/tobe_grid], count 0
+[rospy.internal][INFO] 2026-12-23 19:50:30,706: topic[/Odometry] adding connection to [/odom_frequency_conversion], count 0
+[rospy.core][INFO] 2026-12-23 19:51:13,754: signal_shutdown [signal-2]
+[rospy.internal][INFO] 2026-12-23 19:51:13,768: topic[/Odometry] removing connection to /odom_frequency_conversion
+[rospy.internal][INFO] 2026-12-23 19:51:13,768: topic[/cloud_registered] removing connection to /tobe_grid
+[rospy.impl.masterslave][INFO] 2026-12-23 19:51:13,769: signal-2
+[rospy.core][INFO] 2026-12-23 19:51:14,358: signal_shutdown [atexit]
