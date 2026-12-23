@@ -1,0 +1,25 @@
+[rospy.client][INFO] 1970-01-01 10:17:28,803: init_node, name[/ljt_simulator], pid[27810]
+[xmlrpc][INFO] 1970-01-01 10:17:28,804: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:17:28,815: Started XML-RPC server [http://127.0.0.1:34269/]
+[rospy.init][INFO] 1970-01-01 10:17:28,815: ROS Slave URI: [http://127.0.0.1:34269/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:17:28,816: _ready: http://127.0.0.1:34269/
+[rospy.registration][INFO] 1970-01-01 10:17:28,817: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:17:28,817: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:17:28,916: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:17:28,925: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:17:28,940: topic[/ljt_sim/ctrl] adding connection to [http://127.0.0.1:33135/], count 0
+[rospy.internal][INFO] 1970-01-01 10:17:28,945: topic[/ljt_sim/target] adding connection to [http://127.0.0.1:33135/], count 0
+[rospy.internal][INFO] 1970-01-01 10:17:29,200: topic[/ljt_sim/state] adding connection to [/ljt_test_controller], count 0
+[rospy.internal][INFO] 1970-01-01 10:17:29,202: topic[/ljt_sim/odom] adding connection to [/ljt_test_controller], count 0
+[rospy.internal][INFO] 1970-01-01 10:17:29,203: topic[/ljt_sim/reference] adding connection to [/ljt_test_controller], count 0
+[rospy.internal][INFO] 1970-01-01 10:17:29,206: topic[/ljt_sim/heartbeat] adding connection to [/ljt_test_controller], count 0
+[matplotlib.font_manager][INFO] 1970-01-01 10:17:42,037: Could not open font file /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Could not set the fontsize
+[matplotlib.font_manager][INFO] 1970-01-01 10:17:43,350: generated new fontManager
+[rospy.core][INFO] 1970-01-01 10:17:44,085: signal_shutdown [atexit]
+[rospy.internal][INFO] 1970-01-01 10:17:44,092: topic[/ljt_sim/state] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 1970-01-01 10:17:44,092: topic[/ljt_sim/odom] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 1970-01-01 10:17:44,093: topic[/ljt_sim/reference] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 1970-01-01 10:17:44,094: topic[/ljt_sim/heartbeat] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 1970-01-01 10:17:44,094: topic[/ljt_sim/ctrl] removing connection to http://127.0.0.1:33135/
+[rospy.internal][INFO] 1970-01-01 10:17:44,096: topic[/ljt_sim/target] removing connection to http://127.0.0.1:33135/
+[rospy.impl.masterslave][INFO] 1970-01-01 10:17:44,096: atexit

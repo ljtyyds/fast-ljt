@@ -1,0 +1,38 @@
+[33m[WARN] [10578.118025088]: Shutdown request received.[0m
+[33m[WARN] [10578.120907200]: Reason given for shutdown: [Ground operator selected terminal goal source][0m
+... logging to /home/fast/LJT_software/results/shuttle_19700101_105605_LOqSvw/ros/log/ad788bc4-1dea-11b2-ae9d-85c525d2f43b/roslaunch-fast-47294.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/goal_rc/launch/goal_rc.launch
+[1mstarted roslaunch server http://127.0.0.1:41253/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /goal_rc_node/deadband: 100
+ * /goal_rc_node/goal_duration: 0.2
+ * /goal_rc_node/high_acc_limit: 6.0
+ * /goal_rc_node/high_vel_limit: 3.0
+ * /goal_rc_node/low_acc_limit: 1.0
+ * /goal_rc_node/low_vel_limit: 0.5
+ * /goal_rc_node/max_step: 3.0
+ * /goal_rc_node/mid_acc_limit: 3.0
+ * /goal_rc_node/mid_vel_limit: 1.5
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    goal_rc_node (goal_rc/goal_rc_node)
+
+[1mROS_MASTER_URI=http://127.0.0.1:21457[0m
+]2;/home/fast/Rofly_Software2/src/rofly-software2/planner/goal_rc/launch/goal_rc.launch http://127.0.0.1:21457
+[1mprocess[goal_rc_node-1]: started with pid [47343][0m
+[1m[goal_rc_node-1] process has finished cleanly
+log file: /home/fast/LJT_software/results/shuttle_19700101_105605_LOqSvw/ros/log/ad788bc4-1dea-11b2-ae9d-85c525d2f43b/goal_rc_node-1*.log[0m
+all processes on machine have died, roslaunch will exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

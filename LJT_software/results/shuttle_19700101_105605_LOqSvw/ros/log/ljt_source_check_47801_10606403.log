@@ -1,0 +1,24 @@
+[rospy.client][INFO] 1970-01-01 10:56:46,465: init_node, name[/ljt_source_check_47801_10606403], pid[47801]
+[xmlrpc][INFO] 1970-01-01 10:56:46,466: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:56:46,466: Started XML-RPC server [http://127.0.0.1:40715/]
+[rospy.init][INFO] 1970-01-01 10:56:46,466: ROS Slave URI: [http://127.0.0.1:40715/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:56:46,467: _ready: http://127.0.0.1:40715/
+[rospy.registration][INFO] 1970-01-01 10:56:46,467: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:56:46,467: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:56:46,567: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:56:46,570: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:56:46,597: topic[/Odometry_imu] adding connection to [http://127.0.0.1:46283/], count 0
+[rospy.internal][INFO] 1970-01-01 10:56:46,612: topic[/mavros/state] adding connection to [http://127.0.0.1:39825/], count 0
+[rospy.internal][INFO] 1970-01-01 10:56:46,623: topic[/ctrl_state] adding connection to [http://127.0.0.1:38583/], count 0
+[rospy.internal][INFO] 1970-01-01 10:56:46,630: topic[/planner_state] adding connection to [http://127.0.0.1:34069/], count 0
+[rospy.internal][INFO] 1970-01-01 10:56:46,638: topic[/error_occurred] adding connection to [http://127.0.0.1:34069/], count 0
+[rospy.internal][INFO] 1970-01-01 10:56:46,639: topic[/tobe_grid/grid_map/mapodom] adding connection to [http://127.0.0.1:40415/], count 0
+[rospy.core][INFO] 1970-01-01 10:56:52,850: signal_shutdown [atexit]
+[rospy.internal][INFO] 1970-01-01 10:56:52,858: topic[/Odometry_imu] removing connection to http://127.0.0.1:46283/
+[rospy.internal][INFO] 1970-01-01 10:56:52,862: topic[/mavros/state] removing connection to http://127.0.0.1:39825/
+[rospy.internal][INFO] 1970-01-01 10:56:52,863: topic[/ctrl_state] removing connection to http://127.0.0.1:38583/
+[rospy.internal][INFO] 1970-01-01 10:56:52,876: topic[/planner_state] removing connection to http://127.0.0.1:34069/
+[rospy.internal][INFO] 1970-01-01 10:56:52,879: topic[/error_occurred] removing connection to http://127.0.0.1:34069/
+[rospy.internal][INFO] 1970-01-01 10:56:52,880: topic[/error_occurred] removing connection to http://127.0.0.1:34069/
+[rospy.internal][INFO] 1970-01-01 10:56:52,880: topic[/tobe_grid/grid_map/mapodom] removing connection to http://127.0.0.1:40415/
+[rospy.impl.masterslave][INFO] 1970-01-01 10:56:52,881: atexit

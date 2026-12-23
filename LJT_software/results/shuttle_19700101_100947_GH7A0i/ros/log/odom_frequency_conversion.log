@@ -1,0 +1,28 @@
+[rospy.client][INFO] 1970-01-01 10:09:51,727: init_node, name[/odom_frequency_conversion], pid[22124]
+[xmlrpc][INFO] 1970-01-01 10:09:51,728: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:09:51,729: Started XML-RPC server [http://127.0.0.1:37391/]
+[rospy.init][INFO] 1970-01-01 10:09:51,730: ROS Slave URI: [http://127.0.0.1:37391/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:09:51,730: _ready: http://127.0.0.1:37391/
+[rospy.registration][INFO] 1970-01-01 10:09:51,743: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:09:51,743: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:09:51,831: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:09:51,842: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:09:51,894: topic[/Odometry] adding connection to [http://127.0.0.1:41597/], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:51,931: topic[/Odometry_imu] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:52,249: topic[/Odometry_imu] adding connection to [/tobe_grid], count 1
+[rospy.internal][INFO] 1970-01-01 10:09:52,287: topic[/mavros/setpoint_raw/local] adding connection to [http://127.0.0.1:36657/], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:52,378: topic[/Odometry_imu] adding connection to [/traj_server_node], count 2
+[rospy.internal][INFO] 1970-01-01 10:09:52,380: topic[/Odometry_imu] adding connection to [/posctrl_node], count 3
+[rospy.internal][INFO] 1970-01-01 10:09:52,694: topic[/Odometry_imu] adding connection to [/global_planning_node], count 4
+[rospy.internal][INFO] 1970-01-01 10:09:53,596: topic[/Odometry_imu] adding connection to [/ljt_source_check_22303_7793392], count 5
+[rospy.internal][INFO] 1970-01-01 10:09:58,461: topic[/Odometry_imu] removing connection to /ljt_source_check_22303_7793392
+[rospy.core][INFO] 1970-01-01 10:10:19,264: signal_shutdown [signal-2]
+[rospy.internal][INFO] 1970-01-01 10:10:19,273: topic[/Odometry_imu] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 1970-01-01 10:10:19,273: topic[/Odometry_imu] removing connection to /tobe_grid
+[rospy.internal][INFO] 1970-01-01 10:10:19,274: topic[/Odometry_imu] removing connection to /traj_server_node
+[rospy.internal][INFO] 1970-01-01 10:10:19,275: topic[/Odometry_imu] removing connection to /posctrl_node
+[rospy.internal][INFO] 1970-01-01 10:10:19,276: topic[/Odometry_imu] removing connection to /global_planning_node
+[rospy.internal][INFO] 1970-01-01 10:10:19,277: topic[/Odometry] removing connection to http://127.0.0.1:41597/
+[rospy.internal][INFO] 1970-01-01 10:10:19,277: topic[/mavros/setpoint_raw/local] removing connection to http://127.0.0.1:36657/
+[rospy.impl.masterslave][INFO] 1970-01-01 10:10:19,277: signal-2
+[rospy.core][INFO] 1970-01-01 10:10:19,879: signal_shutdown [atexit]

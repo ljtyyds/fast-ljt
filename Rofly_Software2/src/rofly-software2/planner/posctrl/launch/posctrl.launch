@@ -1,0 +1,3 @@
+<launch>
+     <node type="posctrl_node" name="posctrl_node" pkg="posctrl" output="log"/>
+</launch>

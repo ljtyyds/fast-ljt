@@ -1,0 +1,6 @@
+
+
+1798010100.886886047  Node Startup
+1798010103.124421229 INFO /ljt_test_controller [/home/fast/Rofly_Software2/src/rofly-software2/planner/posctrl/src/posctrl_node.cpp:94(execFSM)] [topics: /rosout, /ljt_sim/target, /ljt_sim/ctrl] [32mMANUAL_CTRL -> AUTO_HOVER[0m
+1798010103.484328474 INFO /ljt_test_controller [/home/fast/Rofly_Software2/src/rofly-software2/planner/posctrl/src/posctrl_node.cpp:144(execFSM)] [topics: /rosout, /ljt_sim/target, /ljt_sim/ctrl] [32mAUTO_HOVER -> CMD_CTRL[0m
+1798010115.024316468 INFO /ljt_test_controller [/home/fast/Rofly_Software2/src/rofly-software2/planner/posctrl/src/posctrl_node.cpp:180(execFSM)] [topics: /rosout, /ljt_sim/target, /ljt_sim/ctrl] [32mCMD_CTRL -> AUTO_HOVER[0m

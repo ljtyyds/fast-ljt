@@ -1,0 +1,38 @@
+# CMake generated Testfile for 
+# Source directory: /home/fast/Rofly_Software2/src
+# Build directory: /home/fast/Rofly_Software2/build
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("gtest")
+subdirs("rofly-software2/utils/catkin_simple")
+subdirs("rofly-software2/fast_lio_rofly/cpu_monitor")
+subdirs("rofly-software2/utils/DecompROS/decomp_ros_msgs")
+subdirs("rofly-software2/planner/gcopterWithReplan/front_end/self_msgs_and_srvs")
+subdirs("rofly-software2/utils/cmake_utils")
+subdirs("rofly-software2/nlink/nlink_parser")
+subdirs("rofly-software2/odom_frame/odom_frequency_conversion")
+subdirs("rofly-software2/utils/pose_utils")
+subdirs("rofly-software2/utils/quadrotor_msgs")
+subdirs("rofly-software2/gstreamer_usb_cam")
+subdirs("rofly-software2/utils/manual_take_over")
+subdirs("rofly-software2/planner/gcopterWithReplan/mapmsgs")
+subdirs("rofly-software2/planner/goal_rc")
+subdirs("rofly-software2/emergency/mode_trans")
+subdirs("rofly-software2/planner/posctrl")
+subdirs("rofly-software2/planner/raycast")
+subdirs("rofly-software2/fast_lio_rofly/rofly_monitor")
+subdirs("rofly-software2/planner/gcopterWithReplan/gcopter")
+subdirs("rofly-software2/livox_ros_drivers/livox_ros_driver/livox_ros_driver")
+subdirs("rofly-software2/fast_lio_rofly/FAST_LIO")
+subdirs("rofly-software2/planner/gcopterWithReplan/map_gen/mockamap")
+subdirs("rofly-software2/utils/uav_utils")
+subdirs("rofly-software2/utils/DecompROS/decomp_ros_utils")
+subdirs("rofly-software2/planner/gcopterWithReplan/front_end/occ_grid")
+subdirs("rofly-software2/planner/gcopterWithReplan/front_end/path_finder")
+subdirs("rofly-software2/planner/gcopterWithReplan/front_end/rviz_plugins")
+subdirs("rofly-software2/usb_cam")
+subdirs("rofly-software2/Udisk/usb_handler")
+subdirs("rofly-software2/headless_vis_meta/headless_vis")
+subdirs("rofly-software2/fast_lio_rofly/rviz_text")
+subdirs("rofly-software2/fast_lio_rofly/system_monitor")

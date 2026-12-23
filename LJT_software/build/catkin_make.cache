@@ -1,0 +1,2 @@
+ljt_trajectory_demo
+-DCATKIN_DEVEL_PREFIX=/home/fast/LJT_software/devel -DCMAKE_INSTALL_PREFIX=/home/fast/LJT_software/install -G Unix Makefiles

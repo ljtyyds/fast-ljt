@@ -1,0 +1,79 @@
+# 接收地图（暂时弃用了）
+MapTopic:                   '/voxel_map'
+# 接收odom+地图信息
+MapOdomTopic:               '/tobe_grid/grid_map/mapodom'
+# 接收odom信息
+OdomTopic:                  '/Odometry_imu'
+# 接收终点（使用预测位置重规划）
+TargetTopic:                '/move_base_simple/goal'
+# 接收终点（使用ODOM重规划）
+FromOdomTargetTopic:        '/move_base_simple/from_odom_goal'
+# 状态机监测
+StateTopic:                 '/planner_state'
+# 异常状态监测
+ErrorTopic:                 '/error_occurred'
+# 主线程频率
+LoopRate:                   200.0
+# 膨胀半径/m  大于机器人半径
+DilateRadius:               0.3
+# 地图分辨率/m
+VoxelWidth:                 0.1
+# 地图大小/m
+MapBound:                   [-3.0, 3.0, -3.0, 3.0, -3.0, 3.0]
+# 前端最长计算时间/s
+TimeoutRRT:                 0.01
+# 最大速度/m/s
+MaxVelMag:                  1.0    # 4.0
+# MaxVelMag:                  4.0
+# 最大角速度/rad/s
+MaxBdrMag:                  1.1    # 2.1
+# MaxBdrMag:                  2.1    # 2.1
+# 最大倾斜角度(相对于水平面)/rad
+MaxTiltAngle:               0.2    # 1.05
+# MaxTiltAngle:               1.05    # 1.05
+# 最小推力/N
+MinThrust:                  2.0    # 2.0
+# MinThrust:                  2.0    # 2.0
+# 最大推力/N
+MaxThrust:                  40.0    # 12.0
+# MaxThrust:                  12.0    # 12.0
+
+# 下述参数用于计算飞机微分平坦
+# https://github.com/ZJU-FAST-Lab/GCOPTER/blob/main/misc/flatness.pdf
+# 机器人质量/kg
+# VehicleMass:                0.61
+VehicleMass:                2.3
+# 重力加速度/m^2
+GravAcc:                    9.8
+# 水平阻力系数
+HorizDrag:                  0.70    # 0.70
+# 垂直阻力系数
+VertDrag:                   0.80    # 0.80
+# 旋转阻力系数
+ParasDrag:                  0.01    # 0.01
+# 速度阻尼系数
+SpeedEps:                   0.0001  # 0.0001
+
+# 优化：时间项权重，越大飞的越激进 
+WeightT:                    10.0    # 20.0
+# 权重，安全走廊权重，vel权重，角速度权重，倾斜角权重，推力权重，速度朝向夹角权重（越大yaw角越倾向当前速度方向） 
+ChiVec:                     [1.0e+4, 1.0e+4, 1.0e+4, 1.0e+4, 1.0e+5, 10]
+# 光滑项权重，x,y,z,yaw
+EnergyWeights:              [1.0, 1.0, 1.0, 0.3]
+# 惩罚项一阶平滑参数
+SmoothingEps:               1.0e-2
+# 每一段轨迹采样点数量（施加惩罚函数）
+IntegralIntervs:            16
+# 优化收敛容差  越小越难收敛
+RelCostTol:                 1.0e-5
+# 终点容差，距离目标小于该值认为已经到达目标，状态机停止重规划
+GoalTol:                    0.3
+
+# 地图拓展边界大小，用于在已有地图边界外拓展一定范围，便于RRT计算
+ExtandBoundaryDis:          2.0
+# 删除
+# GoalTolerance:              0.2
+# 预计最大规划时间，即重规划时会预测该时间后的位置作为起点
+MaxReplanTime:              0.05
+# 检查未来该时间内轨迹是否有碰撞
+TrajCheckTime:              1.0

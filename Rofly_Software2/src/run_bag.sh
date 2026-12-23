@@ -1,0 +1,1 @@
+rosbag play ~/4.bag --topic /livox/lidar /mavros/imu/data_raw /move_base_simple/goal /livox/lidar:=/livox/lidar1 /mavros/imu/data_raw:=/mavros/imu/data_raw1

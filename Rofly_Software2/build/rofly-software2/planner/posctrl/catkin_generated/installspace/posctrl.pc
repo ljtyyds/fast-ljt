@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/install
+
+Name: posctrl
+Description: Description of posctrl
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

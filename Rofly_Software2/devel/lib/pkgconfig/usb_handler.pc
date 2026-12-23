@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: usb_handler
+Description: Description of usb_handler
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

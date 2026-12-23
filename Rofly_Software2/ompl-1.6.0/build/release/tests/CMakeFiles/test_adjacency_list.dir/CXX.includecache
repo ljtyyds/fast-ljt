@@ -1,0 +1,22 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../../src/ompl/datastructures/AdjacencyList.h
+vector
+-
+boost/thread/mutex.hpp
+-
+
+/home/fast/Rofly_Software2/ompl-1.6.0/tests/datastructures/adjacency_list.cpp
+boost/test/unit_test.hpp
+-
+iostream
+-
+ompl/datastructures/AdjacencyList.h
+/home/fast/Rofly_Software2/ompl-1.6.0/tests/datastructures/ompl/datastructures/AdjacencyList.h
+

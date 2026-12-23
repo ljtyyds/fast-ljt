@@ -1,0 +1,87 @@
+[启动中] /mavros
+[启动中] /livox_lidar_publisher2
+[启动中] /odom_frequency_conversion
+[启动中] /global_planning_node
+[启动中] /traj_server_node
+[启动中] /tobe_grid
+[启动中] /goal_rc_node
+[启动中] /posctrl_node
+[启动中] /forward/usb_cam
+[启动中] /down/usb_cam
+[启动中] /rviz_text_node
+[启动中] /system_monitor_node
+[启动中] /headless_vis_node
+[启动中] /usb_handler
+[启动中] /cpu_monitor
+[启动中] /TargetPointZ
+[启动中] /bird_eye
+[启动中] /emergency_response
+[启动中] /mode_trans_node
+[启动中] /rofly_monitor_node
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 1/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 2/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 2/10 次尝试：未找到 ROS 节点名
+[CPU绑定失败] 第 2/10 次尝试：未找到 ROS 节点名
+[绑定成功] /system_monitor_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /system_monitor_node 已启动
+[绑定成功] /bird_eye → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /bird_eye 已启动
+[绑定成功] /down/usb_cam → CPU [0]
+[成功] /down/usb_cam 已启动
+[绑定成功] /rviz_text_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /rviz_text_node 已启动
+[绑定成功] /odom_frequency_conversion → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /odom_frequency_conversion 已启动
+[绑定成功] /rofly_monitor_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /rofly_monitor_node 已启动
+[绑定成功] /usb_handler → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /usb_handler 已启动
+[绑定成功] /headless_vis_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /headless_vis_node 已启动
+[绑定成功] /goal_rc_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /goal_rc_node 已启动
+[绑定成功] /mavros → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /mavros 已启动
+[绑定成功] /posctrl_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /posctrl_node 已启动
+[绑定成功] /livox_lidar_publisher2 → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /livox_lidar_publisher2 已启动
+[绑定成功] /mode_trans_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /mode_trans_node 已启动
+[绑定成功] /TargetPointZ → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /TargetPointZ 已启动
+[绑定成功] /forward/usb_cam → CPU [0]
+[成功] /forward/usb_cam 已启动
+[绑定成功] /emergency_response → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /emergency_response 已启动
+[绑定成功] /traj_server_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /traj_server_node 已启动
+[绑定成功] /tobe_grid → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /tobe_grid 已启动
+[绑定成功] /global_planning_node → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /global_planning_node 已启动
+[绑定成功] /cpu_monitor → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /cpu_monitor 已启动
+[启动中] /laserMapping
+[绑定成功] /laserMapping → CPU [1, 2, 3, 4, 5, 6, 7]
+[成功] /laserMapping 已启动
+核心栈已启动。

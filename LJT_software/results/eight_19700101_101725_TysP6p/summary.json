@@ -1,0 +1,16 @@
+{
+  "source": "isolated_simulation",
+  "shape": "eight",
+  "height_m": 1.0,
+  "states": [
+    0,
+    1,
+    2,
+    1
+  ],
+  "samples": 982,
+  "rmse_m": 0.029814498869420974,
+  "max_m": 0.06861158646819064,
+  "final_m": 0.00023737235599362462,
+  "heartbeat_drop_to_hover_s": 0.5239847360003296
+}

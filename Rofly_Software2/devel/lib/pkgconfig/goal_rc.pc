@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: goal_rc
+Description: Description of goal_rc
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

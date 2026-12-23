@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Log_Downloader
+
+Exec=terminator --geometry=1100x600+90+50 -T "START" -e "/home/fast/Rofly_Software2/src/log_downloader.sh"
+Icon=/home/fast/Rofly_Software2/src/log.jpeg
+
+Terminal=false
+Type=Application
+Categories=Utility; Application;
+startupNotify=true

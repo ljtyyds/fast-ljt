@@ -1,0 +1,17 @@
+<launch>
+    <node pkg="gstreamer_usb_cam" type="usb_cam_node.py" name="gstreamer_usb_cam" output="log">
+        <!-- Camera 0 Parameters -->
+        <param name="camera0/device" value="/dev/video0" />
+        <param name="camera0/codec" value="mjpeg" />
+        <param name="camera0/width" value="1920" />
+        <param name="camera0/height" value="1080" />
+        <param name="camera0/framerate" value="30" />
+
+        <!-- Camera 1 Parameters -->
+        <param name="camera1/device" value="/dev/video1" />
+        <param name="camera1/codec" value="mjpeg" />
+        <param name="camera1/width" value="1920" />
+        <param name="camera1/height" value="1080" />
+        <param name="camera1/framerate" value="30" />
+    </node>
+</launch>

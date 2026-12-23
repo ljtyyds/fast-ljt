@@ -1,0 +1,8 @@
+prefix=/home/fast/LJT_software/devel
+
+Name: ljt_trajectory_demo
+Description: Description of ljt_trajectory_demo
+Version: 0.2.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,22 @@
+[rospy.client][INFO] 1970-01-01 10:09:52,093: init_node, name[/tobe_grid], pid[22122]
+[xmlrpc][INFO] 1970-01-01 10:09:52,094: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:09:52,096: Started XML-RPC server [http://127.0.0.1:33137/]
+[rospy.init][INFO] 1970-01-01 10:09:52,097: ROS Slave URI: [http://127.0.0.1:33137/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:09:52,097: _ready: http://127.0.0.1:33137/
+[rospy.registration][INFO] 1970-01-01 10:09:52,100: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:09:52,100: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:09:52,198: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:09:52,210: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:09:52,243: topic[/cloud_registered] adding connection to [http://127.0.0.1:41597/], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:52,248: topic[/Odometry_imu] adding connection to [http://127.0.0.1:37391/], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:52,289: topic[/tobe_grid/grid_map/mapodom] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 1970-01-01 10:09:52,695: topic[/tobe_grid/grid_map/mapodom] adding connection to [/global_planning_node], count 1
+[rospy.internal][INFO] 1970-01-01 10:09:53,615: topic[/tobe_grid/grid_map/mapodom] adding connection to [/ljt_source_check_22303_7793392], count 2
+[rospy.internal][INFO] 1970-01-01 10:09:58,519: topic[/tobe_grid/grid_map/mapodom] removing connection to /ljt_source_check_22303_7793392
+[rospy.core][INFO] 1970-01-01 10:10:19,263: signal_shutdown [signal-2]
+[rospy.internal][INFO] 1970-01-01 10:10:19,275: topic[/Odometry_imu] removing connection to http://127.0.0.1:37391/
+[rospy.internal][INFO] 1970-01-01 10:10:19,276: topic[/tobe_grid/grid_map/mapodom] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 1970-01-01 10:10:19,276: topic[/tobe_grid/grid_map/mapodom] removing connection to /global_planning_node
+[rospy.internal][INFO] 1970-01-01 10:10:19,277: topic[/cloud_registered] removing connection to http://127.0.0.1:41597/
+[rospy.impl.masterslave][INFO] 1970-01-01 10:10:19,277: signal-2
+[rospy.core][INFO] 1970-01-01 10:10:19,874: signal_shutdown [atexit]

@@ -1,0 +1,28 @@
+<launch>
+
+	<node pkg="mode_trans" type="mode_trans_node" name="mode_trans_node" output="log">
+		<param name="text_width"	type="int"		value="800"/>
+		<param name="text_height"	type="int"		value="400"/>
+		<param name="text_left"		type="int"		value="780" />
+		<param name="text_top"		type="int"		value="900" />
+		<param name="text_size"		type="int"		value="32" />
+		<param name="text_font"		type="string"	value="宋体" />
+		<param name="line_width"	type="int"		value="4" />
+		<param name="fg_color_r"	type="double"	value="255.0"/>
+		<param name="fg_color_g"	type="double"	value="255.0"/>
+		<param name="fg_color_b"	type="double"	value="255.0"/>
+		<param name="fg_color_a"	type="double"	value="1.0"/>
+		<param name="bg_color_r"	type="double"	value="0.0"/>
+		<param name="bg_color_g"	type="double"	value="0.0"/>
+		<param name="bg_color_b"	type="double"	value="0.0"/>
+		<param name="bg_color_a"	type="double"	value="0.2"/>
+		<param name="emer_count_thre"	type="int"	value="10"/>
+		<param name="psc_posxy_p_manual"	type="double"	value="1.2"/>
+		<param name="psc_velxy_p_manual"	type="double"	value="2.2"/>
+		<param name="psc_velxy_i_manual"	type="double"	value="0.5"/>
+		<param name="psc_posxy_p_guided"	type="double"	value="2.0"/>
+		<param name="psc_velxy_p_guided"	type="double"	value="6.0"/>
+		<param name="psc_velxy_i_guided"	type="double"	value="0.02"/>
+	</node>
+
+</launch>

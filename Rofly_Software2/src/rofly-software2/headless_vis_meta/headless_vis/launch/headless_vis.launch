@@ -1,0 +1,8 @@
+<launch>
+  <!-- Load parameters from YAML file -->
+  <rosparam command="load" file="$(find headless_vis)/config/param.yaml" />
+  
+  <!-- Launch the headless visualizer node -->
+  <node pkg="headless_vis" type="headless_vis_node" name="headless_vis_node" output="log"/>
+
+</launch>

@@ -1,0 +1,10 @@
+{
+  "/rosout_agg": "rosgraph_msgs/Log",
+  "/rosout": "rosgraph_msgs/Log",
+  "/ljt_sim/target": "mavros_msgs/PositionTarget",
+  "/ljt_sim/ctrl": "std_msgs/Int32",
+  "/ljt_sim/state": "mavros_msgs/State",
+  "/ljt_sim/odom": "nav_msgs/Odometry",
+  "/ljt_sim/reference": "quadrotor_msgs/PositionCommand",
+  "/ljt_sim/heartbeat": "std_msgs/Int32"
+}

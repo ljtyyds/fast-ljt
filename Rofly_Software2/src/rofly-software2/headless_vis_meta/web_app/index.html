@@ -1,0 +1,96 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RoFly Visualization</title>
+    <style>
+      body {
+        margin: 0; /* Remove any default body margin */
+        overflow: hidden; /* Hide any overflow outside the screen */
+        background-color: #000;
+      }
+      .class-image {
+        width: 100vw; /* Full viewport width */
+        height: 100vh; /* Full viewport height */
+        object-fit: fill; /* Scale the image to maintain aspect ratio */
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <img class="class-image" src="http://192.168.0.249:8080/visualization" />
+    <script>
+      let G_quality = 10;
+      async function updateQuality() {
+        const startTime = Date.now();
+        try {
+          const response = await fetch("http://192.168.0.249:8080/ping");
+
+          // If the fetch was successful
+          if (response.ok) {
+            const endTime = Date.now();
+            const rtt = endTime - startTime; // RTT in ms
+
+            // Based on the RTT, return the quality level
+            if (rtt < 50) {
+              G_quality = 90; // High-quality for fast connections
+            } else if (rtt < 150) {
+              G_quality =  70; // Medium-quality for stable connections
+            } else if (rtt < 300) {
+              G_quality = 50; // Lower-quality for slower connections
+            } else {
+              G_quality = 10; // Very low quality for poor connections
+            }
+          } else {
+            console.error("Failed to ping. HTTP Error:", response.status);
+          }
+        } catch (error) {
+          console.error("Error ping:", error);
+        }
+      }
+      async function reloadImage() {
+        const img = document.getElementsByClassName("class-image")[0];
+
+        // Check if the image element exists
+        if (!img) {
+          console.error("Image element not found");
+          return;
+        }
+
+        try {
+          // Fetch the image as a Blob
+          const response = await fetch("http://192.168.0.249:8080/visualization?quality=" + G_quality);
+
+          if (response.ok) {
+            // Convert the response to a Blob (binary data)
+            const imageBlob = await response.blob();
+
+            // Create a local URL for the Blob
+            const imageObjectURL = URL.createObjectURL(imageBlob);
+
+            // Revoke the old object URL to free up memory
+            URL.revokeObjectURL(img.src);
+
+            // Update the img src with the new object URL
+            img.src = imageObjectURL;
+          } else {
+            console.error("Failed to fetch image:", response.statusText);
+          }
+        } catch (error) {
+          console.error("Error fetching image:", error);
+        }
+      }
+
+      // Wait until the DOM is fully loaded before setting up the interval
+      window.onload = function () {
+        // Reload the image every 1000 ms (1 second)
+        setInterval(reloadImage, 1000 / 10);
+        setInterval(updateQuality, 1000);
+      };
+    </script>
+  </body>
+</html>

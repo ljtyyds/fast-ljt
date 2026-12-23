@@ -1,0 +1,53 @@
+headless_vis_node: 
+  frequency: 10
+  # my_ip: "192.168.144.50"
+  my_ip: "127.0.0.1"
+
+  text_size_scale: 1.5                    # typical: 1.5
+  text_line_spacing: 50                   # typical: 50
+  text_line_spacing_critical: 60          # typical: 75
+  color_fine: [0.0, 255.0, 0.0]
+  color_normal: [255.0, 128.0, 0.0]
+  color_critical: [0.0, 0.0, 255.0]
+  color_copy: [0.0, 0.0, 0.0]
+
+  virtual_camera_height: 30               # typical: 75 m
+  virtual_camera_fov: 60                  # typical: 60
+  virtual_camera_aspect_ratio: 1.0        # typical: 1.0 (x and y has the same amount of scaling)
+  virtual_camera_is_following: true       # typical: true
+
+
+  pointcloud_downsample_factor: 1.0       #  skipping points typical: 2.0, the number of points skipping during rendering
+
+
+  pointcloud_max_z_height: 25             # Just for the color scaling, if the height > this value, it will all be the same green
+
+  global_axis_length: 2.0                 # typical: 5.0 m, it shows the length of the axis in the world frame
+  global_axis_thickness: 3.0              # typical: 8.0
+  local_axis_length: 2.0                  # typical: 5.0 m
+  local_axis_thickness: 3.0               # typical: 8.0
+  line_thickness: 1.0
+  pointer_size: 1.0
+  planned_path_thickness: 8.0
+
+  corner_image_width: 240                 # typical: 240
+  corner_image_height: 240                # typical: 240
+  image_width: 1920
+  image_height: 1080
+
+  rc_goal_marker_size: 5
+  corner_image_enlarge_factor: 1.5
+
+
+  pointcloud_topic: "/acc_map" # "/cloud_registered"
+  odom_topic: "/Odometry"
+  drone_info_topic: "/drone_info"
+  system_state_topic: "/system_state"
+  Udisk_copy_info_topic: "/Udisk_copy_info"
+  Emer_info_topic: "/emer_info"
+  box_image_topic: "/box_image"
+  forward_camera_topic: "/forward/usb_cam/image_raw"
+  down_camera_topic: "/down/usb_cam/image_raw"
+  planned_path_topic: "/planned_path"
+  output_image_topic: "visualization/image"
+  rc_goal_marker_topic: "/preview_goal_marker"

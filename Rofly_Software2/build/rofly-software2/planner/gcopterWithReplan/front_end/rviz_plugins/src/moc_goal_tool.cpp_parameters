@@ -1,0 +1,7 @@
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_PACKAGE_NAME="rviz_plugins"
+-DROSCONSOLE_BACKEND_LOG4CXX
+-o
+/home/fast/Rofly_Software2/build/rofly-software2/planner/gcopterWithReplan/front_end/rviz_plugins/src/moc_goal_tool.cpp
+/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/rviz_plugins/src/goal_tool.h

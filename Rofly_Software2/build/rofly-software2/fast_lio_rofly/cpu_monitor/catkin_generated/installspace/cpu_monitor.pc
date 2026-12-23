@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/install
+
+Name: cpu_monitor
+Description: Description of cpu_monitor
+Version: 0.1.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

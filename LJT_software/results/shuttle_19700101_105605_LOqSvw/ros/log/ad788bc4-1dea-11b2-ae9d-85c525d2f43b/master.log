@@ -1,0 +1,496 @@
+[rosmaster.main][INFO] 1970-01-01 10:56:07,364: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 1970-01-01 10:56:07,364: Starting ROS Master Node
+[xmlrpc][INFO] 1970-01-01 10:56:07,366: XML-RPC server binding to 127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:56:07,366: Started XML-RPC server [http://127.0.0.1:21457/]
+[rosmaster.master][INFO] 1970-01-01 10:56:07,367: Master initialized: port[21457], uri[http://127.0.0.1:21457/]
+[xmlrpc][INFO] 1970-01-01 10:56:07,367: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 1970-01-01 10:56:07,436: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:07,437: +PARAM [/roslaunch/uris/host_127_0_0_1__41159] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:07,573: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:07,574: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:07,593: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:07,594: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:07,596: +PUB [/rosout_agg] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:07,600: +SUB [/rosout] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,649: +SERVICE [/test_goal_shuttle/get_loggers] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,650: +SERVICE [/test_goal_shuttle/set_logger_level] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,821: +SUB [/Odometry_imu] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,835: +SUB [/mavros/state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,854: +SUB [/ctrl_state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,869: +SUB [/planner_state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,886: +SUB [/error_occurred] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:08,920: +SUB [/tobe_grid/grid_map/mapodom] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:09,840: +SERVICE [/laserMapping/get_loggers] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:09,843: +SERVICE [/laserMapping/set_logger_level] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:09,850: +PUB [/Odometry] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:09,854: +PUB [/cloud_registered] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,025: +SERVICE [/odom_frequency_conversion/get_loggers] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,033: +SERVICE [/odom_frequency_conversion/set_logger_level] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,046: +SUB [/Odometry] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,056: +SUB [/mavros/setpoint_raw/local] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,061: +PUB [/Odometry_imu] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,114: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40993/ ['http://127.0.0.1:46283/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,123: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40993/ ['http://127.0.0.1:46283/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,169: +SERVICE [/tobe_grid/get_loggers] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,172: +SERVICE [/tobe_grid/set_logger_level] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,180: +SUB [/cloud_registered] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,187: +SUB [/Odometry_imu] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,194: +PUB [/tobe_grid/grid_map/mapodom] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,219: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:40993/ ['http://127.0.0.1:40415/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,222: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:40993/ ['http://127.0.0.1:40415/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,261: +SERVICE [/mavros/get_loggers] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,264: +SERVICE [/mavros/set_logger_level] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,278: +PUB [/mavros/state] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,300: +SUB [/mavros/setpoint_raw/local] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,321: +PARAM [/roslaunch/uris/host_127_0_0_1__41111] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,329: publisherUpdate[/mavros/state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:39825/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,337: publisherUpdate[/mavros/state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:39825/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,344: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,344: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,344: +PARAM [/global_planning_node/MapTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,344: +PARAM [/global_planning_node/MapOdomTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,344: +PARAM [/global_planning_node/OdomTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/TargetTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/FromOdomTargetTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/StateTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/ErrorTopic] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/LoopRate] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/DilateRadius] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/VoxelWidth] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/MapBound] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,345: +PARAM [/global_planning_node/TimeoutRRT] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/MaxVelMag] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/MaxBdrMag] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/MaxTiltAngle] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/MinThrust] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/MaxThrust] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/VehicleMass] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/GravAcc] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/HorizDrag] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/VertDrag] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/ParasDrag] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/SpeedEps] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,346: +PARAM [/global_planning_node/WeightT] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/ChiVec] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/EnergyWeights] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/SmoothingEps] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/IntegralIntervs] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/RelCostTol] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/GoalTol] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/ExtandBoundaryDis] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/MaxReplanTime] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/TrajCheckTime] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,347: +PARAM [/global_planning_node/RRT_Star/steer_length] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,348: +PARAM [/global_planning_node/RRT_Star/search_radius] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,348: +PARAM [/global_planning_node/RRT_Star/search_time] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,348: +PARAM [/global_planning_node/RRT_Star/max_tree_node_nums] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,348: +PARAM [/global_planning_node/RRT_Star/use_informed_sampling] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,348: +PARAM [/global_planning_node/RRT_Star/use_GUILD_sampling] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,550: +PUB [/rosout] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,551: +SERVICE [/global_planning_node/get_loggers] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,552: +SERVICE [/global_planning_node/set_logger_level] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,572: +PUB [/visualizer/route] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,573: +PUB [/visualizer/waypoints] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,573: +PUB [/visualizer/trajectory] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,574: +PUB [/visualizer/mesh] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,575: +PUB [/visualizer/edge] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,576: +PUB [/visualizer/spheres] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,576: +PUB [/visualizer/speed] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,577: +PUB [/visualizer/total_thrust] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,577: +PUB [/visualizer/tilt_angle] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,578: +PUB [/visualizer/body_rate] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,579: +PUB [/visualizer/start_final_node] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,584: +SUB [/tobe_grid/grid_map/mapodom] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,588: +SUB [/Odometry_imu] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,592: +SUB [/move_base_simple/goal] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,596: +SUB [/move_base_simple/from_odom_goal] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,597: +PUB [/global_planning_node/surface] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,598: +PUB [/planning/traj] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,600: +PUB [/planner_state] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,601: +PUB [/error_occurred] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,611: +CACHEDPARAM [/rosout_disable_topics_generation] by /global_planning_node
+[rosmaster.master][INFO] 1970-01-01 10:56:10,630: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,632: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,633: publisherUpdate[/planner_state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:34069/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,636: publisherUpdate[/planner_state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:34069/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,637: publisherUpdate[/error_occurred] -> http://127.0.0.1:40993/ ['http://127.0.0.1:34069/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,640: publisherUpdate[/error_occurred] -> http://127.0.0.1:40993/ ['http://127.0.0.1:34069/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,724: +PARAM [/roslaunch/uris/host_127_0_0_1__39767] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,730: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,731: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,831: +PARAM [/roslaunch/uris/host_127_0_0_1__44427] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,836: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,836: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:10,890: +PUB [/rosout] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,892: +SERVICE [/posctrl_node/get_loggers] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,893: +SERVICE [/posctrl_node/set_logger_level] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,899: +SUB [/mavros/state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,905: +SUB [/Odometry_imu] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,909: +SUB [/setpoints_cmd] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,911: +PUB [/mavros/setpoint_raw/local] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,912: +PUB [/ctrl_state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,917: +SUB [/planner_state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,934: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,936: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,936: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:46283/ ['http://127.0.0.1:38583/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,939: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:39825/ ['http://127.0.0.1:38583/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,940: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:46283/ ['http://127.0.0.1:38583/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,940: publisherUpdate[/ctrl_state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:38583/']
+[rosmaster.master][INFO] 1970-01-01 10:56:10,942: publisherUpdate[/mavros/setpoint_raw/local] -> http://127.0.0.1:39825/ ['http://127.0.0.1:38583/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,942: publisherUpdate[/ctrl_state] -> http://127.0.0.1:40993/ ['http://127.0.0.1:38583/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:10,976: +PUB [/rosout] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,977: +SERVICE [/traj_server_node/get_loggers] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,978: +SERVICE [/traj_server_node/set_logger_level] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,981: +SUB [/planning/traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,984: +SUB [/Odometry_imu] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,985: +PUB [/setpoints_cmd] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,986: +PUB [/traj_server_node/cmd_pos] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,987: +PUB [/traj_server_node/real_traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,987: +PUB [/traj_server_node/cmd_traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,988: +PUB [/traj_server_node/traj_pva_yaw] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:10,991: +CACHEDPARAM [/rosout_disable_topics_generation] by /traj_server_node
+[rosmaster.master][INFO] 1970-01-01 10:56:11,041: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']
+[rosmaster.master][INFO] 1970-01-01 10:56:11,042: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38583/ ['http://127.0.0.1:38375/']
+[rosmaster.master][INFO] 1970-01-01 10:56:11,043: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:11,044: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38583/ ['http://127.0.0.1:38375/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:12,190: +PARAM [/roslaunch/uris/host_127_0_0_1__41253] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,198: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,198: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/max_step] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/deadband] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/goal_duration] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/low_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/mid_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/high_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/low_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/mid_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,199: +PARAM [/goal_rc_node/high_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:12,385: +PUB [/rosout] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,387: +SERVICE [/goal_rc_node/get_loggers] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,389: +SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,402: +PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,404: +PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,407: +PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,409: +PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,413: +SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,419: +SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,423: +SUB [/mavros/state] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,427: +SUB [/planner_state] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:12,447: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/', 'http://127.0.0.1:37209/']
+[rosmaster.master][INFO] 1970-01-01 10:56:12,448: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:37209/']
+[rosmaster.master][INFO] 1970-01-01 10:56:12,450: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:37209/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:12,451: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/', 'http://127.0.0.1:37209/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:13,262: +SERVICE [/ljt_source_check_47351_10573080/get_loggers] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,265: +SERVICE [/ljt_source_check_47351_10573080/set_logger_level] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,272: +SUB [/Odometry_imu] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,284: +SUB [/mavros/state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,291: +SUB [/ctrl_state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,301: +SUB [/planner_state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,306: +SUB [/error_occurred] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:13,318: +SUB [/tobe_grid/grid_map/mapodom] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,119: +CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 1970-01-01 10:56:18,222: -PUB [/rosout] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,224: -PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,225: -PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,226: -PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,227: -PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,228: -SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,230: -SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,230: -SUB [/mavros/state] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,232: -SUB [/planner_state] /goal_rc_node http://127.0.0.1:37209/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,233: -SERVICE [/goal_rc_node/get_loggers] /goal_rc_node rosrpc://127.0.0.1:54709
+[rosmaster.master][INFO] 1970-01-01 10:56:18,233: -SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node rosrpc://127.0.0.1:54709
+[rosmaster.master][INFO] 1970-01-01 10:56:18,234: -CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 1970-01-01 10:56:18,267: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']
+[rosmaster.master][INFO] 1970-01-01 10:56:18,268: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:18,269: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:18,271: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:18,551: -SUB [/Odometry_imu] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,551: -SUB [/mavros/state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,551: -SUB [/ctrl_state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,551: -SUB [/planner_state] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,552: -SUB [/error_occurred] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,552: -SUB [/tobe_grid/grid_map/mapodom] /ljt_source_check_47351_10573080 http://127.0.0.1:45655/
+[rosmaster.master][INFO] 1970-01-01 10:56:18,552: -SERVICE [/ljt_source_check_47351_10573080/get_loggers] /ljt_source_check_47351_10573080 rosrpc://127.0.0.1:34353
+[rosmaster.master][INFO] 1970-01-01 10:56:18,552: -SERVICE [/ljt_source_check_47351_10573080/set_logger_level] /ljt_source_check_47351_10573080 rosrpc://127.0.0.1:34353
+[rosmaster.master][INFO] 1970-01-01 10:56:19,385: +PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,397: -PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,410: +SUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,421: +PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,423: +PUB [/cur_tar_pt] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,426: +PUB [/preview_goal_marker] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:19,473: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:40993/']
+[rosmaster.master][INFO] 1970-01-01 10:56:19,474: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ ['http://127.0.0.1:40993/']
+[rosmaster.master][INFO] 1970-01-01 10:56:19,475: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:40993/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:19,476: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:19,476: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:19,477: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:40993/']
+[rosmaster.master][INFO] 1970-01-01 10:56:19,477: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:40993/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:19,478: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ ['http://127.0.0.1:40993/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:19,999: +CACHEDPARAM [/rosout_disable_topics_generation] by /posctrl_node
+[rosmaster.master][INFO] 1970-01-01 10:56:20,002: +CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.master][INFO] 1970-01-01 10:56:45,754: -PUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:45,757: -PUB [/cur_tar_pt] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:45,760: -PUB [/preview_goal_marker] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:45,828: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:45,830: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:45,830: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:45,833: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:46,573: +SERVICE [/ljt_source_check_47801_10606403/get_loggers] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,575: +SERVICE [/ljt_source_check_47801_10606403/set_logger_level] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,581: +SUB [/Odometry_imu] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,587: +SUB [/mavros/state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,592: +SUB [/ctrl_state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,616: +SUB [/planner_state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,625: +SUB [/error_occurred] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:46,634: +SUB [/tobe_grid/grid_map/mapodom] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,638: +PARAM [/roslaunch/uris/host_127_0_0_1__39759] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,643: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,643: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/max_step] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/deadband] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/goal_duration] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/low_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/mid_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/high_vel_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/low_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,644: +PARAM [/goal_rc_node/mid_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,645: +PARAM [/goal_rc_node/high_acc_limit] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:56:52,800: +PUB [/rosout] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,802: +SERVICE [/goal_rc_node/get_loggers] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,803: +SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,815: +PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,816: +PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,818: +PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,819: +PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,823: +SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,835: +SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,839: +SUB [/mavros/state] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,845: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/', 'http://127.0.0.1:35823/']
+[rosmaster.master][INFO] 1970-01-01 10:56:52,846: +SUB [/planner_state] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,848: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/', 'http://127.0.0.1:35823/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:52,848: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:35823/']
+[rosmaster.master][INFO] 1970-01-01 10:56:52,849: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ ['http://127.0.0.1:35823/']
+[rosmaster.master][INFO] 1970-01-01 10:56:52,850: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ ['http://127.0.0.1:35823/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:52,852: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ ['http://127.0.0.1:35823/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:52,853: -SUB [/Odometry_imu] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,853: -SUB [/mavros/state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,853: -SUB [/ctrl_state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,854: -SUB [/planner_state] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,854: -SUB [/error_occurred] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,854: -SUB [/tobe_grid/grid_map/mapodom] /ljt_source_check_47801_10606403 http://127.0.0.1:40715/
+[rosmaster.master][INFO] 1970-01-01 10:56:52,854: -SERVICE [/ljt_source_check_47801_10606403/get_loggers] /ljt_source_check_47801_10606403 rosrpc://127.0.0.1:35849
+[rosmaster.master][INFO] 1970-01-01 10:56:52,854: -SERVICE [/ljt_source_check_47801_10606403/set_logger_level] /ljt_source_check_47801_10606403 rosrpc://127.0.0.1:35849
+[rosmaster.master][INFO] 1970-01-01 10:56:53,242: +CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 1970-01-01 10:56:53,345: -PUB [/rosout] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,346: -PUB [/move_base_simple/goal] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,347: -PUB [/cur_tar_pt] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,348: -PUB [/drone_0_ego_planner_node/planning/vel_acc_vec] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,349: -PUB [/preview_goal_marker] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,349: -SUB [/Odometry_imu] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,350: -SUB [/mavros/rc/in] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,351: -SUB [/mavros/state] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,351: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']
+[rosmaster.master][INFO] 1970-01-01 10:56:53,352: -SUB [/planner_state] /goal_rc_node http://127.0.0.1:35823/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,353: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38583/', 'http://127.0.0.1:38375/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,354: -SERVICE [/goal_rc_node/get_loggers] /goal_rc_node rosrpc://127.0.0.1:50817
+[rosmaster.master][INFO] 1970-01-01 10:56:53,355: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,355: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,356: -SERVICE [/goal_rc_node/set_logger_level] /goal_rc_node rosrpc://127.0.0.1:50817
+[rosmaster.master][INFO] 1970-01-01 10:56:53,357: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:34069/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,360: publisherUpdate[/move_base_simple/goal] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,361: -CACHEDPARAM [/rosout_disable_topics_generation] by /goal_rc_node
+[rosmaster.master][INFO] 1970-01-01 10:56:53,374: -SUB [/mavros/setpoint_raw/local] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,375: -PUB [/mavros/state] /mavros http://127.0.0.1:39825/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,375: -SERVICE [/mavros/get_loggers] /mavros rosrpc://127.0.0.1:41295
+[rosmaster.master][INFO] 1970-01-01 10:56:53,375: -SERVICE [/mavros/set_logger_level] /mavros rosrpc://127.0.0.1:41295
+[rosmaster.master][INFO] 1970-01-01 10:56:53,376: -SUB [/Odometry] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,376: -SUB [/mavros/setpoint_raw/local] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,376: -PUB [/Odometry_imu] /odom_frequency_conversion http://127.0.0.1:46283/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,377: -SERVICE [/odom_frequency_conversion/get_loggers] /odom_frequency_conversion rosrpc://127.0.0.1:34791
+[rosmaster.master][INFO] 1970-01-01 10:56:53,377: -SERVICE [/odom_frequency_conversion/set_logger_level] /odom_frequency_conversion rosrpc://127.0.0.1:34791
+[rosmaster.master][INFO] 1970-01-01 10:56:53,378: -PUB [/Odometry] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,378: -PUB [/cloud_registered] /laserMapping http://127.0.0.1:33595/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,378: -SERVICE [/laserMapping/get_loggers] /laserMapping rosrpc://127.0.0.1:42021
+[rosmaster.master][INFO] 1970-01-01 10:56:53,378: -SERVICE [/laserMapping/set_logger_level] /laserMapping rosrpc://127.0.0.1:42021
+[rosmaster.master][INFO] 1970-01-01 10:56:53,379: -SUB [/cloud_registered] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,379: -SUB [/Odometry_imu] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,379: -PUB [/tobe_grid/grid_map/mapodom] /tobe_grid http://127.0.0.1:40415/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,380: -SERVICE [/tobe_grid/get_loggers] /tobe_grid rosrpc://127.0.0.1:35341
+[rosmaster.master][INFO] 1970-01-01 10:56:53,380: -SERVICE [/tobe_grid/set_logger_level] /tobe_grid rosrpc://127.0.0.1:35341
+[rosmaster.master][INFO] 1970-01-01 10:56:53,461: publisherUpdate[/mavros/state] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,462: publisherUpdate[/mavros/state] -> http://127.0.0.1:38583/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,463: publisherUpdate[/mavros/state] -> http://127.0.0.1:38583/ []: sec=0.00, result=[0, 'Unknown Error', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,464: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40415/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,465: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40415/ []: sec=0.00, exception=[Errno 111] Connection refused
+[rosmaster.master][INFO] 1970-01-01 10:56:53,466: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,471: publisherUpdate[/mavros/state] -> http://127.0.0.1:40993/ []: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,471: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,472: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:34069/ []: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,473: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38583/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,474: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,474: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38375/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,475: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38583/ []: sec=0.00, result=[0, 'Unknown Error', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,476: publisherUpdate[/cloud_registered] -> http://127.0.0.1:40415/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,477: publisherUpdate[/cloud_registered] -> http://127.0.0.1:40415/ []: sec=0.00, exception=[Errno 111] Connection refused
+[rosmaster.master][INFO] 1970-01-01 10:56:53,479: publisherUpdate[/Odometry_imu] -> http://127.0.0.1:38375/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,480: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:40993/ []
+[rosmaster.threadpool][ERROR] 1970-01-01 10:56:53,481: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/threadpool.py", line 218, in run
+    result = cmd(*args)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/master_api.py", line 210, in publisher_update_task
+    ret = xmlrpcapi(api).publisherUpdate('/master', topic, pub_uris)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1109, in __call__
+    return self.__send(self.__name, args)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1450, in __request
+    response = self.__transport.request(
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1153, in request
+    return self.single_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1165, in single_request
+    http_conn = self.send_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1278, in send_request
+    self.send_content(connection, request_body)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1308, in send_content
+    connection.endheaders(request_body)
+  File "/usr/lib/python3.8/http/client.py", line 1251, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.8/http/client.py", line 1011, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.8/http/client.py", line 951, in send
+    self.connect()
+  File "/usr/lib/python3.8/http/client.py", line 922, in connect
+    self.sock = self._create_connection(
+  File "/usr/lib/python3.8/socket.py", line 808, in create_connection
+    raise err
+  File "/usr/lib/python3.8/socket.py", line 796, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+[rosmaster.threadpool][ERROR] 1970-01-01 10:56:53,482: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/threadpool.py", line 218, in run
+    result = cmd(*args)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/master_api.py", line 210, in publisher_update_task
+    ret = xmlrpcapi(api).publisherUpdate('/master', topic, pub_uris)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1109, in __call__
+    return self.__send(self.__name, args)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1450, in __request
+    response = self.__transport.request(
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1153, in request
+    return self.single_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1165, in single_request
+    http_conn = self.send_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1278, in send_request
+    self.send_content(connection, request_body)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1308, in send_content
+    connection.endheaders(request_body)
+  File "/usr/lib/python3.8/http/client.py", line 1251, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.8/http/client.py", line 1011, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.8/http/client.py", line 951, in send
+    self.connect()
+  File "/usr/lib/python3.8/http/client.py", line 922, in connect
+    self.sock = self._create_connection(
+  File "/usr/lib/python3.8/socket.py", line 808, in create_connection
+    raise err
+  File "/usr/lib/python3.8/socket.py", line 796, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+[rosmaster.master][INFO] 1970-01-01 10:56:53,485: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,485: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:34069/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,487: publisherUpdate[/tobe_grid/grid_map/mapodom] -> http://127.0.0.1:34069/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,574: -PUB [/rosout] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,576: -PUB [/mavros/setpoint_raw/local] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,578: -PUB [/ctrl_state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,579: -SUB [/mavros/state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,580: -PUB [/rosout] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,581: -PUB [/setpoints_cmd] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,582: -PUB [/traj_server_node/cmd_pos] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,582: -PUB [/traj_server_node/real_traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,583: -PUB [/traj_server_node/cmd_traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,584: -SUB [/Odometry_imu] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,584: -PUB [/traj_server_node/traj_pva_yaw] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,585: -SUB [/setpoints_cmd] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,586: -SUB [/planning/traj] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,586: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38375/']
+[rosmaster.master][INFO] 1970-01-01 10:56:53,587: -PUB [/rosout] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,588: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38583/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,586: publisherUpdate[/ctrl_state] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,590: publisherUpdate[/setpoints_cmd] -> http://127.0.0.1:38583/ []: sec=0.00, exception=<Fault -1: 'publisherUpdate: unknown method name'>
+[rosmaster.threadpool][ERROR] 1970-01-01 10:56:53,591: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/threadpool.py", line 218, in run
+    result = cmd(*args)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosmaster/master_api.py", line 210, in publisher_update_task
+    ret = xmlrpcapi(api).publisherUpdate('/master', topic, pub_uris)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1109, in __call__
+    return self.__send(self.__name, args)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1450, in __request
+    response = self.__transport.request(
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1153, in request
+    return self.single_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1169, in single_request
+    return self.parse_response(resp)
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 1341, in parse_response
+    return u.close()
+  File "/usr/lib/python3.8/xmlrpc/client.py", line 655, in close
+    raise Fault(**self._stack[0])
+xmlrpc.client.Fault: <Fault -1: 'publisherUpdate: unknown method name'>
+
+[rosmaster.master][INFO] 1970-01-01 10:56:53,592: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/', 'http://127.0.0.1:38375/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,592: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/']
+[rosmaster.master][INFO] 1970-01-01 10:56:53,594: -PUB [/visualizer/route] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,591: publisherUpdate[/ctrl_state] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,595: -PUB [/visualizer/waypoints] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,596: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ ['http://127.0.0.1:34069/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,596: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,597: -PUB [/visualizer/trajectory] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,597: publisherUpdate[/rosout] -> http://127.0.0.1:40911/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,598: -PUB [/visualizer/mesh] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,599: -SUB [/Odometry_imu] /traj_server_node http://127.0.0.1:38375/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,600: -PUB [/visualizer/edge] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,600: -SUB [/planner_state] /posctrl_node http://127.0.0.1:38583/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,601: -PUB [/visualizer/spheres] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,602: -SERVICE [/traj_server_node/get_loggers] /traj_server_node rosrpc://127.0.0.1:57269
+[rosmaster.master][INFO] 1970-01-01 10:56:53,603: -PUB [/visualizer/speed] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,604: -SERVICE [/posctrl_node/get_loggers] /posctrl_node rosrpc://127.0.0.1:39495
+[rosmaster.master][INFO] 1970-01-01 10:56:53,605: -PUB [/visualizer/total_thrust] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,605: -SERVICE [/posctrl_node/set_logger_level] /posctrl_node rosrpc://127.0.0.1:39495
+[rosmaster.master][INFO] 1970-01-01 10:56:53,606: -SERVICE [/traj_server_node/set_logger_level] /traj_server_node rosrpc://127.0.0.1:57269
+[rosmaster.master][INFO] 1970-01-01 10:56:53,606: -PUB [/visualizer/tilt_angle] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,607: -CACHEDPARAM [/rosout_disable_topics_generation] by /posctrl_node
+[rosmaster.master][INFO] 1970-01-01 10:56:53,608: -CACHEDPARAM [/rosout_disable_topics_generation] by /traj_server_node
+[rosmaster.master][INFO] 1970-01-01 10:56:53,608: -PUB [/visualizer/body_rate] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,609: -PUB [/visualizer/start_final_node] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,609: -PUB [/global_planning_node/surface] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,614: -PUB [/planning/traj] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,616: -PUB [/planner_state] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,617: -PUB [/error_occurred] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,618: -SUB [/tobe_grid/grid_map/mapodom] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,619: -SUB [/Odometry_imu] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,620: -SUB [/move_base_simple/goal] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,620: -SUB [/move_base_simple/from_odom_goal] /global_planning_node http://127.0.0.1:34069/
+[rosmaster.master][INFO] 1970-01-01 10:56:53,622: -SERVICE [/global_planning_node/get_loggers] /global_planning_node rosrpc://127.0.0.1:36791
+[rosmaster.master][INFO] 1970-01-01 10:56:53,623: -SERVICE [/global_planning_node/set_logger_level] /global_planning_node rosrpc://127.0.0.1:36791
+[rosmaster.master][INFO] 1970-01-01 10:56:53,624: -CACHEDPARAM [/rosout_disable_topics_generation] by /global_planning_node
+[rosmaster.master][INFO] 1970-01-01 10:56:53,692: publisherUpdate[/planner_state] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,696: publisherUpdate[/planner_state] -> http://127.0.0.1:40993/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:53,697: publisherUpdate[/error_occurred] -> http://127.0.0.1:40993/ []
+[rosmaster.master][INFO] 1970-01-01 10:56:53,702: publisherUpdate[/error_occurred] -> http://127.0.0.1:40993/ []: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:56:54,336: -SUB [/Odometry_imu] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/mavros/state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/ctrl_state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/planner_state] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/error_occurred] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/tobe_grid/grid_map/mapodom] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,337: -SUB [/move_base_simple/goal] /test_goal_shuttle http://127.0.0.1:40993/
+[rosmaster.master][INFO] 1970-01-01 10:56:54,338: -SERVICE [/test_goal_shuttle/get_loggers] /test_goal_shuttle rosrpc://127.0.0.1:35499
+[rosmaster.master][INFO] 1970-01-01 10:56:54,338: -SERVICE [/test_goal_shuttle/set_logger_level] /test_goal_shuttle rosrpc://127.0.0.1:35499
+[rosmaster.master][INFO] 1970-01-01 10:56:55,300: -PUB [/rosout_agg] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:55,302: -SUB [/rosout] /rosout http://127.0.0.1:40911/
+[rosmaster.master][INFO] 1970-01-01 10:56:55,303: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:45699
+[rosmaster.master][INFO] 1970-01-01 10:56:55,303: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:45699
+[rosmaster.master][INFO] 1970-01-01 10:56:55,304: -CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.main][INFO] 1970-01-01 10:56:55,342: keyboard interrupt, will exit
+[rosmaster.main][INFO] 1970-01-01 10:56:55,342: stopping master...
+[rospy.core][INFO] 1970-01-01 10:56:55,343: signal_shutdown [atexit]

@@ -1,0 +1,23 @@
+[rospy.client][INFO] 2026-12-23 15:21:41,474: init_node, name[/ljt_mock_vehicle], pid[17497]
+[xmlrpc][INFO] 2026-12-23 15:21:41,475: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 2026-12-23 15:21:41,476: Started XML-RPC server [http://127.0.0.1:39003/]
+[rospy.init][INFO] 2026-12-23 15:21:41,476: ROS Slave URI: [http://127.0.0.1:39003/]
+[rospy.impl.masterslave][INFO] 2026-12-23 15:21:41,476: _ready: http://127.0.0.1:39003/
+[rospy.registration][INFO] 2026-12-23 15:21:41,477: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 15:21:41,477: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-12-23 15:21:41,576: registered with master
+[rospy.simtime][INFO] 2026-12-23 15:21:41,584: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-12-23 15:21:41,600: topic[/ljt_sim/ctrl] adding connection to [http://127.0.0.1:42945/], count 0
+[rospy.internal][INFO] 2026-12-23 15:21:41,601: topic[/ljt_sim/target] adding connection to [http://127.0.0.1:42945/], count 0
+[rospy.internal][INFO] 2026-12-23 15:21:41,878: topic[/ljt_sim/state] adding connection to [/ljt_test_controller], count 0
+[rospy.internal][INFO] 2026-12-23 15:21:41,879: topic[/ljt_sim/odom] adding connection to [/ljt_test_controller], count 0
+[rospy.internal][INFO] 2026-12-23 15:21:44,499: topic[/ljt_sim/odom] adding connection to [/ljt_line_17534_1798010504299], count 1
+[rospy.internal][INFO] 2026-12-23 15:21:44,500: topic[/ljt_sim/state] adding connection to [/ljt_line_17534_1798010504299], count 1
+[rospy.internal][INFO] 2026-12-23 15:22:01,405: topic[/ljt_sim/odom] removing connection to /ljt_line_17534_1798010504299
+[rospy.internal][INFO] 2026-12-23 15:22:01,406: topic[/ljt_sim/state] removing connection to /ljt_line_17534_1798010504299
+[rospy.core][INFO] 2026-12-23 15:22:02,125: signal_shutdown [atexit]
+[rospy.internal][INFO] 2026-12-23 15:22:02,131: topic[/ljt_sim/state] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 2026-12-23 15:22:02,132: topic[/ljt_sim/odom] removing connection to /ljt_test_controller
+[rospy.internal][INFO] 2026-12-23 15:22:02,132: topic[/ljt_sim/ctrl] removing connection to http://127.0.0.1:42945/
+[rospy.internal][INFO] 2026-12-23 15:22:02,133: topic[/ljt_sim/target] removing connection to http://127.0.0.1:42945/
+[rospy.impl.masterslave][INFO] 2026-12-23 15:22:02,134: atexit

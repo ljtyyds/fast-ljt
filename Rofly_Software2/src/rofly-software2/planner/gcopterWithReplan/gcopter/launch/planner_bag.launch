@@ -1,0 +1,9 @@
+<launch> 
+
+  <!-- <node name="plotjuggler" pkg="plotjuggler" type="plotjuggler" output="screen" args="-l $(find plan_manager)/plotjuggler/plotjuggler.xml"/> -->
+
+  <node name="play_bag_node" pkg="play_bag" type="play_bag_node" output="screen"/>
+
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(find gcopter)/config/global_planning.rviz" />
+
+</launch> 

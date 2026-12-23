@@ -1,0 +1,35 @@
+[rospy.client][INFO] 1970-01-01 10:19:09,823: init_node, name[/test_goal_shuttle], pid[28929]
+[xmlrpc][INFO] 1970-01-01 10:19:09,824: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:19:09,824: Started XML-RPC server [http://127.0.0.1:36533/]
+[rospy.init][INFO] 1970-01-01 10:19:09,825: ROS Slave URI: [http://127.0.0.1:36533/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:19:09,825: _ready: http://127.0.0.1:36533/
+[rospy.registration][INFO] 1970-01-01 10:19:09,828: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:19:09,829: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:19:09,926: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:19:09,932: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:19:11,549: topic[/Odometry_imu] adding connection to [http://127.0.0.1:37379/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:11,645: topic[/mavros/state] adding connection to [http://127.0.0.1:43067/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:11,846: topic[/tobe_grid/grid_map/mapodom] adding connection to [http://127.0.0.1:44707/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:12,251: topic[/ctrl_state] adding connection to [http://127.0.0.1:38051/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:12,261: topic[/planner_state] adding connection to [http://127.0.0.1:46249/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:12,265: topic[/error_occurred] adding connection to [http://127.0.0.1:46249/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:20,953: topic impl's ref count is zero, deleting topic /move_base_simple/goal...
+[rospy.internal][INFO] 1970-01-01 10:19:20,993: topic[/move_base_simple/goal] adding connection to [http://127.0.0.1:36533/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:20,995: topic[/move_base_simple/goal] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:21,196: topic[/move_base_simple/goal] adding connection to [/global_planning_node], count 1
+[rospy.internal][INFO] 1970-01-01 10:19:48,643: topic impl's ref count is zero, deleting topic /move_base_simple/goal...
+[rospy.internal][INFO] 1970-01-01 10:19:48,644: topic[/move_base_simple/goal] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 1970-01-01 10:19:48,645: topic[/move_base_simple/goal] removing connection to /global_planning_node
+[rospy.internal][INFO] 1970-01-01 10:19:48,646: topic[/move_base_simple/goal] removing connection to http://127.0.0.1:36533/
+[rospy.internal][INFO] 1970-01-01 10:19:48,651: topic impl's ref count is zero, deleting topic /cur_tar_pt...
+[rospy.internal][INFO] 1970-01-01 10:19:48,655: topic impl's ref count is zero, deleting topic /preview_goal_marker...
+[rospy.internal][INFO] 1970-01-01 10:19:55,873: topic[/move_base_simple/goal] adding connection to [http://127.0.0.1:39471/], count 0
+[rospy.internal][INFO] 1970-01-01 10:19:56,858: topic[/move_base_simple/goal] removing connection to http://127.0.0.1:39471/
+[rospy.internal][INFO] 1970-01-01 10:19:56,895: topic[/mavros/state] removing connection to http://127.0.0.1:43067/
+[rospy.internal][INFO] 1970-01-01 10:19:56,897: topic[/Odometry_imu] removing connection to http://127.0.0.1:37379/
+[rospy.internal][INFO] 1970-01-01 10:19:56,899: topic[/tobe_grid/grid_map/mapodom] removing connection to http://127.0.0.1:44707/
+[rospy.internal][INFO] 1970-01-01 10:19:57,102: topic[/ctrl_state] removing connection to http://127.0.0.1:38051/
+[rospy.internal][INFO] 1970-01-01 10:19:57,146: topic[/planner_state] removing connection to http://127.0.0.1:46249/
+[rospy.internal][INFO] 1970-01-01 10:19:57,150: topic[/error_occurred] removing connection to http://127.0.0.1:46249/
+[rospy.core][INFO] 1970-01-01 10:19:57,818: signal_shutdown [atexit]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:19:57,826: atexit

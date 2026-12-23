@@ -1,0 +1,79 @@
+[rosmaster.main][INFO] 2026-12-23 15:18:28,606: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 2026-12-23 15:18:28,606: Starting ROS Master Node
+[xmlrpc][INFO] 2026-12-23 15:18:28,607: XML-RPC server binding to 127.0.0.1:21457
+[xmlrpc][INFO] 2026-12-23 15:18:28,608: Started XML-RPC server [http://127.0.0.1:21457/]
+[rosmaster.master][INFO] 2026-12-23 15:18:28,608: Master initialized: port[21457], uri[http://127.0.0.1:21457/]
+[xmlrpc][INFO] 2026-12-23 15:18:28,608: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 2026-12-23 15:18:28,630: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 15:18:28,632: +PARAM [/roslaunch/uris/host_127_0_0_1__39317] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 15:18:28,757: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 15:18:28,758: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-12-23 15:18:28,769: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:28,770: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:28,772: +PUB [/rosout_agg] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:28,776: +SUB [/rosout] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,090: +PUB [/rosout] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,091: +SERVICE [/ljt_test_controller/get_loggers] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,092: +SERVICE [/ljt_test_controller/set_logger_level] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,096: +SUB [/ljt_sim/state] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,101: +SUB [/ljt_sim/odom] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,104: +SUB [/ljt_sim/reference] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,105: +PUB [/ljt_sim/target] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,106: +PUB [/ljt_sim/ctrl] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,107: publisherUpdate[/rosout] -> http://127.0.0.1:43489/ ['http://127.0.0.1:42359/']
+[rosmaster.master][INFO] 2026-12-23 15:18:29,110: +SUB [/ljt_sim/heartbeat] /ljt_test_controller http://127.0.0.1:42359/
+[rosmaster.master][INFO] 2026-12-23 15:18:29,119: publisherUpdate[/rosout] -> http://127.0.0.1:43489/ ['http://127.0.0.1:42359/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:30,455: +SERVICE [/ljt_mock_vehicle/get_loggers] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,457: +SERVICE [/ljt_mock_vehicle/set_logger_level] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,458: +PUB [/ljt_sim/state] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,459: +PUB [/ljt_sim/odom] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,461: +SUB [/ljt_sim/ctrl] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,463: +SUB [/ljt_sim/target] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:30,510: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:42359/ ['http://127.0.0.1:42397/']
+[rosmaster.master][INFO] 2026-12-23 15:18:30,512: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:42359/ ['http://127.0.0.1:42397/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:30,512: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:42359/ ['http://127.0.0.1:42397/']
+[rosmaster.master][INFO] 2026-12-23 15:18:30,513: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:42359/ ['http://127.0.0.1:42397/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:31,289: +CACHEDPARAM [/rosout_disable_topics_generation] by /ljt_test_controller
+[rosmaster.master][INFO] 2026-12-23 15:18:31,291: +CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.master][INFO] 2026-12-23 15:18:33,281: +SERVICE [/ljt_line_16795_1798010313112/get_loggers] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:33,282: +SERVICE [/ljt_line_16795_1798010313112/set_logger_level] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:33,286: +SUB [/ljt_sim/odom] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:33,290: +SUB [/ljt_sim/state] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:33,294: +SUB [/ljt_sim/ctrl] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:33,298: +SUB [/ljt_sim/target] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:37,333: +PUB [/ljt_sim/reference] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:37,335: +PUB [/ljt_sim/heartbeat] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:37,421: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:42359/ ['http://127.0.0.1:41721/']
+[rosmaster.master][INFO] 2026-12-23 15:18:37,423: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:42359/ ['http://127.0.0.1:41721/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:37,424: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:42359/ ['http://127.0.0.1:41721/']
+[rosmaster.master][INFO] 2026-12-23 15:18:37,425: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:42359/ ['http://127.0.0.1:41721/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:49,696: -PUB [/ljt_sim/heartbeat] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:49,701: -PUB [/ljt_sim/reference] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:49,741: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:42359/ []
+[rosmaster.master][INFO] 2026-12-23 15:18:49,743: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:42359/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:49,744: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:42359/ []
+[rosmaster.master][INFO] 2026-12-23 15:18:49,745: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:42359/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:50,212: -SUB [/ljt_sim/odom] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,213: -SUB [/ljt_sim/state] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,213: -SUB [/ljt_sim/ctrl] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,213: -SUB [/ljt_sim/target] /ljt_line_16795_1798010313112 http://127.0.0.1:41721/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,213: -SERVICE [/ljt_line_16795_1798010313112/get_loggers] /ljt_line_16795_1798010313112 rosrpc://127.0.0.1:46739
+[rosmaster.master][INFO] 2026-12-23 15:18:50,213: -SERVICE [/ljt_line_16795_1798010313112/set_logger_level] /ljt_line_16795_1798010313112 rosrpc://127.0.0.1:46739
+[rosmaster.master][INFO] 2026-12-23 15:18:50,957: -SUB [/ljt_sim/ctrl] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,957: -SUB [/ljt_sim/target] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,957: -PUB [/ljt_sim/state] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,957: -PUB [/ljt_sim/odom] /ljt_mock_vehicle http://127.0.0.1:42397/
+[rosmaster.master][INFO] 2026-12-23 15:18:50,958: -SERVICE [/ljt_mock_vehicle/get_loggers] /ljt_mock_vehicle rosrpc://127.0.0.1:39543
+[rosmaster.master][INFO] 2026-12-23 15:18:50,958: -SERVICE [/ljt_mock_vehicle/set_logger_level] /ljt_mock_vehicle rosrpc://127.0.0.1:39543
+[rosmaster.master][INFO] 2026-12-23 15:18:51,044: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:42359/ []
+[rosmaster.master][INFO] 2026-12-23 15:18:51,046: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:42359/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:51,046: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:42359/ []
+[rosmaster.master][INFO] 2026-12-23 15:18:51,047: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:42359/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-12-23 15:18:51,854: -PUB [/rosout_agg] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:51,855: -SUB [/rosout] /rosout http://127.0.0.1:43489/
+[rosmaster.master][INFO] 2026-12-23 15:18:51,856: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:56051
+[rosmaster.master][INFO] 2026-12-23 15:18:51,857: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:56051
+[rosmaster.master][INFO] 2026-12-23 15:18:51,858: -CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.main][INFO] 2026-12-23 15:18:51,962: keyboard interrupt, will exit
+[rosmaster.main][INFO] 2026-12-23 15:18:51,962: stopping master...
+[rospy.core][INFO] 2026-12-23 15:18:51,963: signal_shutdown [atexit]

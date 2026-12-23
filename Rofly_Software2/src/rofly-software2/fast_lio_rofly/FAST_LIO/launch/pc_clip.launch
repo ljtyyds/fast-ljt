@@ -1,0 +1,13 @@
+<launch>
+<!-- Launch file for Livox MID360 LiDAR -->
+    
+    <node pkg="fast_lio" type="bird_eye" name="bird_eye" output="log">
+		<param name="length_x_clipped" type="double" value="10.0" />
+		<param name="length_y_clipped" type="double" value="10.0" />
+		<param name="length_z_clipped" type="double" value="0.2" /> 
+		<param name="lidar_obstacle_radius" type="double" value="4" />
+		<param name="IMG_WIDTH" type="int" value="1000" />
+		<param name="IMG_HEIGHT" type="int" value="1000" />
+	</node>
+
+</launch>

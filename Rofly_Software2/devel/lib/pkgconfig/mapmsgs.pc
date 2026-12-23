@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: mapmsgs
+Description: Description of mapmsgs
+Version: 0.0.0
+Cflags: -I/home/fast/Rofly_Software2/devel/include
+Libs: -L${prefix}/lib 
+Requires: roscpp message_generation std_msgs geometry_msgs nav_msgs sensor_msgs

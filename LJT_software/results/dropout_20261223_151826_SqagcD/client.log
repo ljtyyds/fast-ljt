@@ -1,0 +1,3 @@
+Start xyz: (1.2, -0.5, 1.35) yaw: 0.0 height: 1.0 direction: world +X
+RESULT_DIR=/home/fast/LJT_software/results/dropout_20261223_151826_SqagcD/line_log_oj1f_2_j
+Stopped: Missing/stale /Odometry_imu

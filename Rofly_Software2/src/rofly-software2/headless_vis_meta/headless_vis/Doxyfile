@@ -1,0 +1,36 @@
+# Doxyfile template
+
+# Project details
+PROJECT_NAME           = "headless_vis"
+PROJECT_NUMBER         = "0.0.1"
+
+# Input and output directories
+INPUT                  = ./src, ./include/headless_vis
+OUTPUT_DIRECTORY       = ./docs
+
+# File extensions to parse
+FILE_PATTERNS          = *.h *.cpp
+
+# Documentation format
+GENERATE_HTML          = YES
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex                  # Folder for LaTeX output
+LATEX_CMD_NAME         = pdflatex               # Command to compile LaTeX to PDF
+LATEX_BUILDER          = YES                   # Enable building of LaTeX files
+MARKDOWN_SUPPORT       = YES
+
+
+# Source code browsing
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# Enable warnings
+WARNINGS               = YES
+
+# Exclude directories
+EXCLUDE_PATTERNS       = */build/* */thirdparty/*
+
+INPUT += mainpage.md
+USE_MDFILE_AS_MAINPAGE = mainpage.md

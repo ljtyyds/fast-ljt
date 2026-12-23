@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: path_finder
+Description: Description of path_finder
+Version: 0.0.0
+Cflags: -I/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/path_finder/include
+Libs: -L${prefix}/lib -lpath_finder
+Requires: occ_grid

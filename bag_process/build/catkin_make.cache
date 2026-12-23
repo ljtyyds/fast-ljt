@@ -1,0 +1,2 @@
+bag2pcd
+-DCATKIN_DEVEL_PREFIX=/home/fast/bag_process/devel -DCMAKE_INSTALL_PREFIX=/home/fast/bag_process/install -G Unix Makefiles

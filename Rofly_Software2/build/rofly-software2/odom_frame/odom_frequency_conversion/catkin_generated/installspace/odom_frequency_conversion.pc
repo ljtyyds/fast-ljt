@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/install
+
+Name: odom_frequency_conversion
+Description: Description of odom_frequency_conversion
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: roscpp std_msgs

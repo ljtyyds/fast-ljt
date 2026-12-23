@@ -1,0 +1,36 @@
+{
+  "goal_rc_conflict_guard": "PASS",
+  "planner": [
+    1,
+    2,
+    5,
+    1,
+    2,
+    5,
+    1
+  ],
+  "controller": [
+    0,
+    1,
+    2,
+    1,
+    2,
+    1
+  ],
+  "shuttle_2m_any_height": "PASS",
+  "goals": [
+    [
+      -3.2162452993532727e-16,
+      2.0,
+      1.65
+    ],
+    [
+      0.0,
+      0.0,
+      1.65
+    ]
+  ],
+  "preview_and_stop": "PASS",
+  "obstacle_error_guard": "PASS",
+  "odom_dropout_guard": "PASS"
+}

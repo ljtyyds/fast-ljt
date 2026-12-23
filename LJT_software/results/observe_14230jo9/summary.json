@@ -1,0 +1,29 @@
+{
+  "source": "/home/fast/rofly-bag-1.bag",
+  "counts": {
+    "/Odometry_imu": 1436,
+    "/ctrl_state": 1435,
+    "/mavros/state": 0,
+    "/setpoints_cmd": 0,
+    "/planner_state": 1990
+  },
+  "ctrl_states": {
+    "0": 1435
+  },
+  "fcu": [],
+  "frames": {
+    "world": 1436
+  },
+  "max_gap_s": 1797919157.4449093,
+  "non_increasing": 0,
+  "segments": 2,
+  "median_interval_s": 0.010000352000133717,
+  "last_z_world_m": -138664583.53184497,
+  "z_range_m": [
+    -5.3922654222119813e+45,
+    -0.0036092416615783403
+  ],
+  "ground_datum_m": null,
+  "last_height_above_datum_m": null,
+  "last_height_within_10cm_of_1m": null
+}

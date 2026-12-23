@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/install
+
+Name: rofly_monitor
+Description: Description of rofly_monitor
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

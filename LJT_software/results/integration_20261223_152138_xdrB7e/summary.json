@@ -1,0 +1,17 @@
+{
+  "source": "isolated_line_integration",
+  "dropout": false,
+  "states": [
+    0,
+    1,
+    2,
+    1
+  ],
+  "peak_x": 1.69998076438977,
+  "final_x": 1.19999996764506,
+  "rmse_m": 0.011503018606165786,
+  "max_m": 0.03079947550124551,
+  "samples": 573,
+  "ground_z": 0.35,
+  "height_m": 1.0
+}

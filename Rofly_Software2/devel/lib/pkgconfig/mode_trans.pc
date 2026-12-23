@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: mode_trans
+Description: Description of mode_trans
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

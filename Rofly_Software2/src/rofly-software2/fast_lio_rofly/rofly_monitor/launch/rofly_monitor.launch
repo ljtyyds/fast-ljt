@@ -1,0 +1,5 @@
+<launch>
+
+	<node pkg="rofly_monitor" type="rofly_monitor_node" name="rofly_monitor_node" output="log"/>
+
+</launch>

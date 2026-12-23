@@ -1,0 +1,8 @@
+prefix=/home/fast/Rofly_Software2/devel
+
+Name: serial
+Description: Description of serial
+Version: 1.2.1
+Cflags: -I/home/fast/Rofly_Software2/src/rofly-software2/nlink/nlink_parser/extern/serial/include
+Libs: -L${prefix}/lib -lserial -lrt -lpthread
+Requires: 

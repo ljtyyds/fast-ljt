@@ -1,0 +1,1 @@
+{"run": "35576954-1de4-11b2-99aa-f9435052d2fb", "nodes": {"/global_planning_node": "http://127.0.0.1:45467/", "/laserMapping": "http://127.0.0.1:41597/", "/mavros": "http://127.0.0.1:37901/", "/odom_frequency_conversion": "http://127.0.0.1:37391/", "/posctrl_node": "http://127.0.0.1:36657/", "/tobe_grid": "http://127.0.0.1:33137/", "/traj_server_node": "http://127.0.0.1:35125/"}}

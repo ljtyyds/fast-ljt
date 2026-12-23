@@ -1,0 +1,22 @@
+[rospy.client][INFO] 1970-01-01 10:14:47,734: init_node, name[/mavros], pid[25776]
+[xmlrpc][INFO] 1970-01-01 10:14:47,754: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 10:14:47,754: Started XML-RPC server [http://127.0.0.1:41349/]
+[rospy.init][INFO] 1970-01-01 10:14:47,755: ROS Slave URI: [http://127.0.0.1:41349/]
+[rospy.impl.masterslave][INFO] 1970-01-01 10:14:47,755: _ready: http://127.0.0.1:41349/
+[rospy.registration][INFO] 1970-01-01 10:14:47,757: Registering with master node http://127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:14:47,757: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 1970-01-01 10:14:47,856: registered with master
+[rospy.simtime][INFO] 1970-01-01 10:14:47,862: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 1970-01-01 10:14:48,005: topic[/mavros/state] adding connection to [/test_goal_shuttle], count 0
+[rospy.internal][INFO] 1970-01-01 10:14:48,642: topic[/mavros/setpoint_raw/local] adding connection to [http://127.0.0.1:35731/], count 0
+[rospy.internal][INFO] 1970-01-01 10:14:48,839: topic[/mavros/state] adding connection to [/posctrl_node], count 1
+[rospy.internal][INFO] 1970-01-01 10:14:50,283: topic[/mavros/state] adding connection to [/goal_rc_node], count 2
+[rospy.internal][INFO] 1970-01-01 10:14:50,966: topic[/mavros/state] adding connection to [/ljt_source_check_26016_8090756], count 3
+[rospy.internal][INFO] 1970-01-01 10:14:55,917: topic[/mavros/state] removing connection to /goal_rc_node
+[rospy.internal][INFO] 1970-01-01 10:14:56,144: topic[/mavros/state] removing connection to /ljt_source_check_26016_8090756
+[rospy.core][INFO] 1970-01-01 10:15:22,696: signal_shutdown [signal-2]
+[rospy.internal][INFO] 1970-01-01 10:15:22,702: topic[/mavros/state] removing connection to /test_goal_shuttle
+[rospy.internal][INFO] 1970-01-01 10:15:22,703: topic[/mavros/state] removing connection to /posctrl_node
+[rospy.internal][INFO] 1970-01-01 10:15:22,703: topic[/mavros/setpoint_raw/local] removing connection to http://127.0.0.1:35731/
+[rospy.impl.masterslave][INFO] 1970-01-01 10:15:22,704: signal-2
+[rospy.core][INFO] 1970-01-01 10:15:23,316: signal_shutdown [atexit]

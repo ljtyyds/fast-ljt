@@ -1,0 +1,2 @@
+set(self_msgs_and_srvs_MESSAGE_FILES "/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/self_msgs_and_srvs/msg/input_point.msg;/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/self_msgs_and_srvs/msg/output_point.msg")
+set(self_msgs_and_srvs_SERVICE_FILES "/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/self_msgs_and_srvs/srv/GlbObsRcv.srv;/home/fast/Rofly_Software2/src/rofly-software2/planner/gcopterWithReplan/front_end/self_msgs_and_srvs/srv/LearningSampler.srv")

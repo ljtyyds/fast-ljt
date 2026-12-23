@@ -1,0 +1,67 @@
+[rosmaster.main][INFO] 1970-01-01 10:17:26,983: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 1970-01-01 10:17:26,983: Starting ROS Master Node
+[xmlrpc][INFO] 1970-01-01 10:17:26,986: XML-RPC server binding to 127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 10:17:26,986: Started XML-RPC server [http://127.0.0.1:21457/]
+[rosmaster.master][INFO] 1970-01-01 10:17:26,987: Master initialized: port[21457], uri[http://127.0.0.1:21457/]
+[xmlrpc][INFO] 1970-01-01 10:17:26,987: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 1970-01-01 10:17:27,032: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:17:27,034: +PARAM [/roslaunch/uris/host_127_0_0_1__42717] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:17:27,174: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:17:27,175: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 10:17:27,183: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,184: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,186: +PUB [/rosout_agg] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,189: +SUB [/rosout] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,532: +PUB [/rosout] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,533: +SERVICE [/ljt_test_controller/get_loggers] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,534: +SERVICE [/ljt_test_controller/set_logger_level] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,538: +SUB [/ljt_sim/state] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,541: +SUB [/ljt_sim/odom] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,544: +SUB [/ljt_sim/reference] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,545: +PUB [/ljt_sim/target] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,545: +PUB [/ljt_sim/ctrl] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,552: +SUB [/ljt_sim/heartbeat] /ljt_test_controller http://127.0.0.1:33135/
+[rosmaster.master][INFO] 1970-01-01 10:17:27,585: publisherUpdate[/rosout] -> http://127.0.0.1:33545/ ['http://127.0.0.1:33135/']
+[rosmaster.master][INFO] 1970-01-01 10:17:27,599: publisherUpdate[/rosout] -> http://127.0.0.1:33545/ ['http://127.0.0.1:33135/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:28,928: +SERVICE [/ljt_simulator/get_loggers] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,931: +SERVICE [/ljt_simulator/set_logger_level] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,934: +SUB [/ljt_sim/ctrl] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,937: +SUB [/ljt_sim/target] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,939: +PUB [/ljt_sim/state] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,943: +PUB [/ljt_sim/odom] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,947: +PUB [/ljt_sim/reference] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,950: +PUB [/ljt_sim/heartbeat] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:28,988: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']
+[rosmaster.master][INFO] 1970-01-01 10:17:28,991: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:28,991: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']
+[rosmaster.master][INFO] 1970-01-01 10:17:28,992: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:28,993: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']
+[rosmaster.master][INFO] 1970-01-01 10:17:28,994: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:28,994: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']
+[rosmaster.master][INFO] 1970-01-01 10:17:28,995: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:33135/ ['http://127.0.0.1:34269/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:29,607: +CACHEDPARAM [/rosout_disable_topics_generation] by /ljt_test_controller
+[rosmaster.master][INFO] 1970-01-01 10:17:29,611: +CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.master][INFO] 1970-01-01 10:17:44,088: -SUB [/ljt_sim/ctrl] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,088: -SUB [/ljt_sim/target] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,088: -PUB [/ljt_sim/state] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,088: -PUB [/ljt_sim/odom] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,089: -PUB [/ljt_sim/reference] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,089: -PUB [/ljt_sim/heartbeat] /ljt_simulator http://127.0.0.1:34269/
+[rosmaster.master][INFO] 1970-01-01 10:17:44,089: -SERVICE [/ljt_simulator/get_loggers] /ljt_simulator rosrpc://127.0.0.1:33843
+[rosmaster.master][INFO] 1970-01-01 10:17:44,089: -SERVICE [/ljt_simulator/set_logger_level] /ljt_simulator rosrpc://127.0.0.1:33843
+[rosmaster.master][INFO] 1970-01-01 10:17:44,119: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:33135/ []
+[rosmaster.master][INFO] 1970-01-01 10:17:44,121: publisherUpdate[/ljt_sim/state] -> http://127.0.0.1:33135/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:44,121: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:33135/ []
+[rosmaster.master][INFO] 1970-01-01 10:17:44,122: publisherUpdate[/ljt_sim/odom] -> http://127.0.0.1:33135/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:44,123: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:33135/ []
+[rosmaster.master][INFO] 1970-01-01 10:17:44,123: publisherUpdate[/ljt_sim/reference] -> http://127.0.0.1:33135/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:44,124: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:33135/ []
+[rosmaster.master][INFO] 1970-01-01 10:17:44,124: publisherUpdate[/ljt_sim/heartbeat] -> http://127.0.0.1:33135/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 10:17:45,031: -PUB [/rosout_agg] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:45,032: -SUB [/rosout] /rosout http://127.0.0.1:33545/
+[rosmaster.master][INFO] 1970-01-01 10:17:45,033: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:46625
+[rosmaster.master][INFO] 1970-01-01 10:17:45,034: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:46625
+[rosmaster.master][INFO] 1970-01-01 10:17:45,035: -CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.main][INFO] 1970-01-01 10:17:45,137: keyboard interrupt, will exit
+[rosmaster.main][INFO] 1970-01-01 10:17:45,138: stopping master...
+[rospy.core][INFO] 1970-01-01 10:17:45,138: signal_shutdown [atexit]

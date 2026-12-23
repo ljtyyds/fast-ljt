@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<launch>
+  <arg name="_OdomTopic" value="/Odometry_imu"/>
+  <arg name="_traj_topic" value="/planning/traj"/>
+
+  <node pkg="gcopter" name="traj_server_node" type="traj_server_node" output="log">
+      <remap from="/position_cmd" to="/setpoints_cmd"/>
+      <remap from="~traj" to="$(arg _traj_topic)"/>
+      <remap from="~odom" to="$(arg _OdomTopic)"/>
+  </node>
+
+
+</launch>

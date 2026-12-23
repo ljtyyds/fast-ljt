@@ -1,0 +1,15 @@
+<launch>
+
+<!-- 	<param name="leaf_size" type="double" value="0.1"/> -->
+<!-- 	<param name="leaf_size_filter_accMap" type="double" value="0.1"/> -->
+<!-- 	 距离地面的高度--> -->
+<!-- 	<param name="heightZ" type="double" value="2.0"/> -->
+<!-- 	<param name="z_min" type="double" value="-10.0"/> -->
+<!-- 	<param name="z_max" type="double" value="10.0"/> -->
+<!-- 	<param name="z_step" type="double" value="0.5"/> -->
+<!-- 	<param name="radius" type="double" value="1.0"/> -->
+<!-- 	<param name="height" type="double" value="2.0"/> -->
+	<rosparam command="load" file="$(find fast_lio)/config/mid360.yaml" />
+	<node pkg="fast_lio" type="TargetPointZ" name="TargetPointZ" output="log" />
+
+</launch>

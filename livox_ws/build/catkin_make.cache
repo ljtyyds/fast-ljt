@@ -1,0 +1,2 @@
+livox_ros_driver/livox_ros_driver:livox_ros_driver2
+-DROS_EDITION=ROS1 -DCATKIN_DEVEL_PREFIX=/home/fast/livox_ws/devel -DCMAKE_INSTALL_PREFIX=/home/fast/livox_ws/install -G Unix Makefiles

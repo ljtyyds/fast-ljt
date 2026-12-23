@@ -1,0 +1,7 @@
+<launch>
+
+	<rosparam command="load" file="$(find fast_lio)/config/mid360.yaml" />
+
+    <node pkg="fast_lio" type="emergency_response" name="emergency_response" output="log" /> 
+
+</launch>
