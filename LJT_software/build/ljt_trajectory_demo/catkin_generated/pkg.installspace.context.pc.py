@@ -5,4 +5,4 @@ PROJECT_CATKIN_DEPENDS = "".replace(';', ' ')
 PKG_CONFIG_LIBRARIES_WITH_PREFIX = "".split(';') if "" != "" else []
 PROJECT_NAME = "ljt_trajectory_demo"
 PROJECT_SPACE_DIR = "/home/fast/LJT_software/install"
-PROJECT_VERSION = "0.2.0"
+PROJECT_VERSION = "1.0.0"

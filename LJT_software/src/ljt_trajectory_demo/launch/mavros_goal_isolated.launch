@@ -1,7 +1,0 @@
-<launch>
-  <!-- Scope the remap to MAVROS alone. The planner still uses /move_base_simple/goal. -->
-  <group>
-    <remap from="/move_base_simple/goal" to="/ljt_isolated/mavros_goal"/>
-    <include file="$(find mavros)/launch/apm.launch"/>
-  </group>
-</launch>

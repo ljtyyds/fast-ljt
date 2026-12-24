@@ -1,0 +1,1 @@
+{"distance_cap_rejects_2m":"PASS","mavros_silent_coexist_and_auto_stop_rc":"PASS","non_mavros_competitor_guard":"PASS","shuttle_1m_any_height":"PASS","preview_and_stop":"PASS","obstacle_error_guard":"PASS","rogue_mavros_goal_guard":"PASS","odom_dropout_guard":"PASS","fault_recovery_reuse_feed":"PASS","goal_rc_restore":"PASS","cpp_test_rss_mib":19.492188}

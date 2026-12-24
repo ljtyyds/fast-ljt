@@ -1,0 +1,2 @@
+stamp,elapsed,cycle,leg,tx,ty,tz,x,y,z,xy_error,dz,speed,planner,ctrl,error,retries
+2340.240387,0.007936,1,B,0.799879,1.000151,1.650006,0.799879,0.000151,1.650006,1.000000,0.000000,0.110000,1,1,,0

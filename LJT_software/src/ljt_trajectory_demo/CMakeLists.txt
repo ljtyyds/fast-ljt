@@ -1,10 +1,41 @@
 cmake_minimum_required(VERSION 3.0.2)
 project(ljt_trajectory_demo)
-find_package(catkin REQUIRED)
+
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+
+add_compile_options(-std=c++17 -O2 -Wall -Wextra)
+
+find_package(catkin REQUIRED COMPONENTS
+  roscpp
+  roslib
+  geometry_msgs
+  nav_msgs
+  std_msgs
+  mavros_msgs
+  visualization_msgs
+  sensor_msgs
+  mapmsgs
+  xmlrpcpp
+)
+
 catkin_package()
-catkin_install_python(PROGRAMS scripts/sim.py scripts/observe.py scripts/line.py scripts/test_line.py scripts/dedicated_controller.py
-  scripts/ground_switch.py scripts/height_watch.py scripts/goal_shuttle.py
-  scripts/goal_source_switch.py scripts/test_goal_shuttle.py scripts/boot_shuttle.py
-  DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
-install(DIRECTORY launch/ DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch)
-install(PROGRAMS shuttle.sh run_sim.sh DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
+
+include_directories(
+  src
+  ${catkin_INCLUDE_DIRS}
+)
+
+add_executable(goal_shuttle_node src/goal_shuttle_node.cpp)
+target_link_libraries(goal_shuttle_node ${catkin_LIBRARIES})
+
+add_executable(test_goal_shuttle_node src/test_goal_shuttle_node.cpp)
+target_link_libraries(test_goal_shuttle_node ${catkin_LIBRARIES})
+
+install(TARGETS goal_shuttle_node test_goal_shuttle_node
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(PROGRAMS shuttle.sh run_sim.sh
+  DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)

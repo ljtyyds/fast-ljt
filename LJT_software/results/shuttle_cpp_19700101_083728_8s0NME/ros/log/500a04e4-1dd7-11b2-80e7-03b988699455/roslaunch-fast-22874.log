@@ -1,0 +1,87 @@
+[roslaunch][INFO] 1970-01-01 08:37:29,235: Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+[roslaunch][INFO] 1970-01-01 08:37:29,244: Done checking log file disk usage. Usage is <1GB.
+[roslaunch][INFO] 1970-01-01 08:37:29,245: roslaunch starting with args ['roscore', '--core', '-p', '21457']
+[roslaunch][INFO] 1970-01-01 08:37:29,245: roslaunch env is environ({'SHELL': '/bin/bash', 'ROS_VERSION': '1', 'PKG_CONFIG_PATH': '/home/fast/LJT_software/devel/lib/pkgconfig:/home/fast/Rofly_Software2/devel/lib/pkgconfig:/opt/ros/noetic/lib/pkgconfig', 'ROS_PYTHON_VERSION': '3', 'LC_ADDRESS': 'zh_CN.UTF-8', 'LC_NAME': 'zh_CN.UTF-8', 'PARENT_NET': 'net:[4026531969]', 'LC_MONETARY': 'zh_CN.UTF-8', 'ROS_PACKAGE_PATH': '/home/fast/LJT_software/src:/home/fast/Rofly_Software2/src:/opt/ros/noetic/share', 'ROSLISP_PACKAGE_DIRECTORIES': '/home/fast/LJT_software/devel/share/common-lisp:/home/fast/Rofly_Software2/devel/share/common-lisp', 'PWD': '/home/fast/LJT_software', 'LOGNAME': 'fast', 'LJT_SHUTTLE_RESULTS': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME', 'XDG_SESSION_TYPE': 'tty', 'ROS_LOG_DIR': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log', 'MOTD_SHOWN': 'pam', 'ROS_IP': '127.0.0.1', 'HOME': '/home/fast', 'LC_PAPER': 'zh_CN.UTF-8', 'LANG': 'en_US.UTF-8', 'ROS_ETC_DIR': '/opt/ros/noetic/etc/ros', 'CMAKE_PREFIX_PATH': '/home/fast/LJT_software/devel:/home/fast/Rofly_Software2/devel:/opt/ros/noetic', 'SSH_CONNECTION': '10.200.1.168 56008 10.200.2.125 22', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/fast/Rofly_Software2/devel/lib/python3/dist-packages:/opt/ros/noetic/lib/python3/dist-packages', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'USER': 'fast', 'ROS_HOME': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros', 'SHLVL': '1', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'ROS_MASTER_URI': 'http://127.0.0.1:21457', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'XDG_SESSION_ID': '10', 'LD_LIBRARY_PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/home/fast/LJT_software/devel/lib:/home/fast/Rofly_Software2/devel/lib:/opt/ros/noetic/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib', 'XDG_RUNTIME_DIR': '/run/user/1000', 'ARCHDIR': 'LinuxARM', 'SSH_CLIENT': '10.200.1.168 56008 22', 'EUSDIR': '/opt/ros/noetic/share/euslisp/jskeus/eus/', 'LC_TIME': 'zh_CN.UTF-8', 'PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_ROOT': '/opt/ros/noetic/share/ros', 'ROS_DISTRO': 'noetic', 'LC_NUMERIC': 'zh_CN.UTF-8', 'OLDPWD': '/home/fast', '_': '/opt/ros/noetic/bin/roscore', 'ROS_LOG_FILENAME': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log/500a04e4-1dd7-11b2-80e7-03b988699455/roslaunch-fast-22874.log'})
+[roslaunch][INFO] 1970-01-01 08:37:29,245: starting in server mode
+[roslaunch.parent][INFO] 1970-01-01 08:37:29,245: starting roslaunch parent run
+[roslaunch][INFO] 1970-01-01 08:37:29,246: loading roscore config file /opt/ros/noetic/etc/ros/roscore.xml
+[roslaunch][INFO] 1970-01-01 08:37:29,671: Added core node of type [rosout/rosout] in namespace [/]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:29,671: start_process_monitor: creating ProcessMonitor
+[roslaunch.pmon][INFO] 1970-01-01 08:37:29,672: created process monitor <ProcessMonitor(ProcessMonitor-1, initial daemon)>
+[roslaunch.pmon][INFO] 1970-01-01 08:37:29,674: start_process_monitor: ProcessMonitor started
+[roslaunch.parent][INFO] 1970-01-01 08:37:29,675: starting parent XML-RPC server
+[roslaunch.server][INFO] 1970-01-01 08:37:29,675: starting roslaunch XML-RPC server
+[roslaunch.server][INFO] 1970-01-01 08:37:29,677: waiting for roslaunch XML-RPC server to initialize
+[xmlrpc][INFO] 1970-01-01 08:37:29,693: XML-RPC server binding to 127.0.0.1:0
+[xmlrpc][INFO] 1970-01-01 08:37:29,694: Started XML-RPC server [http://127.0.0.1:34361/]
+[xmlrpc][INFO] 1970-01-01 08:37:29,694: xml rpc node: starting XML-RPC server
+[roslaunch][INFO] 1970-01-01 08:37:29,704: started roslaunch server http://127.0.0.1:34361/
+[roslaunch.parent][INFO] 1970-01-01 08:37:29,705: ... parent XML-RPC server started
+[roslaunch][INFO] 1970-01-01 08:37:29,705: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:29,708: auto-starting new master
+[roslaunch][INFO] 1970-01-01 08:37:29,709: create_master_process: rosmaster, /opt/ros/noetic/share/ros, 21457, 3, None, False
+[roslaunch][INFO] 1970-01-01 08:37:29,709: process[master]: launching with args [['rosmaster', '--core', '-p', '21457', '-w', '3']]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:29,709: ProcessMonitor.register[master]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:29,709: ProcessMonitor.register[master] complete
+[roslaunch][INFO] 1970-01-01 08:37:29,709: process[master]: starting os process
+[roslaunch][INFO] 1970-01-01 08:37:29,710: process[master]: start w/ args [['rosmaster', '--core', '-p', '21457', '-w', '3', '__log:=/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log/500a04e4-1dd7-11b2-80e7-03b988699455/master.log']]
+[roslaunch][INFO] 1970-01-01 08:37:29,710: process[master]: cwd will be [/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros]
+[roslaunch][INFO] 1970-01-01 08:37:29,728: process[master]: started with pid [22908]
+[roslaunch][INFO] 1970-01-01 08:37:29,729: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:29,830: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:29,931: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,032: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,134: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,235: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,336: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,340: master.is_running[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,343: ROS_MASTER_URI=http://127.0.0.1:21457/
+[roslaunch][INFO] 1970-01-01 08:37:30,345: setting /run_id to 500a04e4-1dd7-11b2-80e7-03b988699455
+[roslaunch][INFO] 1970-01-01 08:37:30,347: setting /roslaunch/uris/host_127_0_0_1__34361' to http://127.0.0.1:34361/
+[roslaunch][INFO] 1970-01-01 08:37:30,350: ... preparing to launch node of type [rosout/rosout]
+[roslaunch][INFO] 1970-01-01 08:37:30,350: create_node_process: package[rosout] type[rosout] machine[Machine(name[] env_loader[None] address[localhost] ssh_port[22] user[None] assignable[True] timeout[10.0])] master_uri[http://127.0.0.1:21457/]
+[roslaunch][INFO] 1970-01-01 08:37:30,351: process[rosout-1]: env[{'SHELL': '/bin/bash', 'ROS_VERSION': '1', 'PKG_CONFIG_PATH': '/home/fast/LJT_software/devel/lib/pkgconfig:/home/fast/Rofly_Software2/devel/lib/pkgconfig:/opt/ros/noetic/lib/pkgconfig', 'ROS_PYTHON_VERSION': '3', 'LC_ADDRESS': 'zh_CN.UTF-8', 'LC_NAME': 'zh_CN.UTF-8', 'PARENT_NET': 'net:[4026531969]', 'LC_MONETARY': 'zh_CN.UTF-8', 'ROS_PACKAGE_PATH': '/home/fast/LJT_software/src:/home/fast/Rofly_Software2/src:/opt/ros/noetic/share', 'ROSLISP_PACKAGE_DIRECTORIES': '/home/fast/LJT_software/devel/share/common-lisp:/home/fast/Rofly_Software2/devel/share/common-lisp', 'PWD': '/home/fast/LJT_software', 'LOGNAME': 'fast', 'LJT_SHUTTLE_RESULTS': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME', 'XDG_SESSION_TYPE': 'tty', 'ROS_LOG_DIR': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log', 'MOTD_SHOWN': 'pam', 'ROS_IP': '127.0.0.1', 'HOME': '/home/fast', 'LC_PAPER': 'zh_CN.UTF-8', 'LANG': 'en_US.UTF-8', 'ROS_ETC_DIR': '/opt/ros/noetic/etc/ros', 'CMAKE_PREFIX_PATH': '/home/fast/LJT_software/devel:/home/fast/Rofly_Software2/devel:/opt/ros/noetic', 'SSH_CONNECTION': '10.200.1.168 56008 10.200.2.125 22', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/home/fast/Rofly_Software2/devel/lib/python3/dist-packages:/opt/ros/noetic/lib/python3/dist-packages', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'USER': 'fast', 'ROS_HOME': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros', 'SHLVL': '1', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'ROS_MASTER_URI': 'http://127.0.0.1:21457/', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'XDG_SESSION_ID': '10', 'LD_LIBRARY_PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/home/fast/LJT_software/devel/lib:/home/fast/Rofly_Software2/devel/lib:/opt/ros/noetic/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/lib', 'XDG_RUNTIME_DIR': '/run/user/1000', 'ARCHDIR': 'LinuxARM', 'SSH_CLIENT': '10.200.1.168 56008 22', 'EUSDIR': '/opt/ros/noetic/share/euslisp/jskeus/eus/', 'LC_TIME': 'zh_CN.UTF-8', 'PATH': '/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/opt/ros/noetic/share/euslisp/jskeus/eus//LinuxARM/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_ROOT': '/opt/ros/noetic/share/ros', 'ROS_DISTRO': 'noetic', 'LC_NUMERIC': 'zh_CN.UTF-8', 'OLDPWD': '/home/fast', '_': '/opt/ros/noetic/bin/roscore', 'ROS_LOG_FILENAME': '/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log/500a04e4-1dd7-11b2-80e7-03b988699455/roslaunch-fast-22874.log'}]
+[roslaunch][INFO] 1970-01-01 08:37:30,487: process[rosout-1]: args[['/opt/ros/noetic/lib/rosout/rosout', '__name:=rosout']]
+[roslaunch][INFO] 1970-01-01 08:37:30,488: ... created process [rosout-1]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:30,488: ProcessMonitor.register[rosout-1]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:30,488: ProcessMonitor.register[rosout-1] complete
+[roslaunch][INFO] 1970-01-01 08:37:30,488: ... registered process [rosout-1]
+[roslaunch][INFO] 1970-01-01 08:37:30,488: process[rosout-1]: starting os process
+[roslaunch][INFO] 1970-01-01 08:37:30,489: process[rosout-1]: start w/ args [['/opt/ros/noetic/lib/rosout/rosout', '__name:=rosout', '__log:=/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros/log/500a04e4-1dd7-11b2-80e7-03b988699455/rosout-1.log']]
+[roslaunch][INFO] 1970-01-01 08:37:30,489: process[rosout-1]: cwd will be [/home/fast/LJT_software/results/shuttle_cpp_19700101_083728_8s0NME/ros]
+[roslaunch][INFO] 1970-01-01 08:37:30,500: process[rosout-1]: started with pid [22929]
+[roslaunch][INFO] 1970-01-01 08:37:30,502: ... successfully launched [rosout-1]
+[roslaunch][INFO] 1970-01-01 08:37:30,502: load_parameters starting ...
+[roslaunch][INFO] 1970-01-01 08:37:30,512: ... load_parameters complete
+[roslaunch][INFO] 1970-01-01 08:37:30,513: launch_nodes: launching local nodes ...
+[roslaunch][INFO] 1970-01-01 08:37:30,513: ... launch_nodes complete
+[roslaunch.pmon][INFO] 1970-01-01 08:37:30,513: registrations completed <ProcessMonitor(ProcessMonitor-1, started daemon 281472843444704)>
+[roslaunch.parent][INFO] 1970-01-01 08:37:30,513: ... roslaunch parent running, waiting for process exit
+[roslaunch][INFO] 1970-01-01 08:37:30,514: spin
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,351: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, started daemon 281472843444704)>
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,390: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 281472843444704)>
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,390: ProcessMonitor._post_run <ProcessMonitor(ProcessMonitor-1, started daemon 281472843444704)>: remaining procs are [<roslaunch.nodeprocess.LocalProcess object at 0xffff80dbbc70>, <roslaunch.nodeprocess.LocalProcess object at 0xffff80dbbb20>]
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,393: ProcessMonitor exit: killing rosout-1
+[roslaunch][INFO] 1970-01-01 08:37:31,393: [rosout-1] killing on exit
+[roslaunch][INFO] 1970-01-01 08:37:31,393: process[rosout-1]: killing os process with pid[22929] pgid[22929]
+[roslaunch][INFO] 1970-01-01 08:37:31,393: [rosout-1] sending SIGINT to pgid [22929]
+[roslaunch][INFO] 1970-01-01 08:37:31,393: [rosout-1] sent SIGINT to pgid [22929]
+[roslaunch][INFO] 1970-01-01 08:37:31,594: process[rosout-1]: SIGINT killed with return value 0
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,594: ProcessMonitor exit: killing master
+[roslaunch][INFO] 1970-01-01 08:37:31,594: [master] killing on exit
+[roslaunch][INFO] 1970-01-01 08:37:31,595: process[master]: killing os process with pid[22908] pgid[22908]
+[roslaunch][INFO] 1970-01-01 08:37:31,595: [master] sending SIGINT to pgid [22908]
+[roslaunch][INFO] 1970-01-01 08:37:31,595: [master] sent SIGINT to pgid [22908]
+[roslaunch][INFO] 1970-01-01 08:37:31,896: process[master]: SIGINT killed with return value 0
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,896: ProcessMonitor exit: cleaning up data structures and signals
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,896: ProcessMonitor exit: pmon has shutdown
+[roslaunch][INFO] 1970-01-01 08:37:31,897: process monitor is done spinning, initiating full shutdown
+[roslaunch][INFO] 1970-01-01 08:37:31,897: runner.stop()
+[roslaunch][INFO] 1970-01-01 08:37:31,897: shutting down processing monitor...
+[roslaunch][INFO] 1970-01-01 08:37:31,897: shutting down processing monitor <ProcessMonitor(ProcessMonitor-1, stopped daemon 281472843444704)>
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,897: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 281472843444704)>
+[roslaunch][INFO] 1970-01-01 08:37:31,897: ... shutting down processing monitor complete
+[roslaunch][INFO] 1970-01-01 08:37:31,897: done
+[roslaunch.pmon][INFO] 1970-01-01 08:37:31,897: ProcessMonitor.shutdown <ProcessMonitor(ProcessMonitor-1, stopped daemon 281472843444704)>
+[rospy.core][INFO] 1970-01-01 08:37:31,898: signal_shutdown [atexit]

@@ -1,0 +1,31 @@
+[rosmaster.main][INFO] 1970-01-01 08:37:30,325: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 1970-01-01 08:37:30,325: Starting ROS Master Node
+[xmlrpc][INFO] 1970-01-01 08:37:30,327: XML-RPC server binding to 127.0.0.1:21457
+[xmlrpc][INFO] 1970-01-01 08:37:30,328: Started XML-RPC server [http://127.0.0.1:21457/]
+[rosmaster.master][INFO] 1970-01-01 08:37:30,328: Master initialized: port[21457], uri[http://127.0.0.1:21457/]
+[xmlrpc][INFO] 1970-01-01 08:37:30,328: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 1970-01-01 08:37:30,346: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 08:37:30,347: +PARAM [/roslaunch/uris/host_127_0_0_1__34361] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 08:37:30,511: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 08:37:30,511: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 1970-01-01 08:37:30,526: +SERVICE [/rosout/get_loggers] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,527: +SERVICE [/rosout/set_logger_level] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,528: +PUB [/rosout_agg] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,531: +SUB [/rosout] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,981: +PUB [/rosout] /test_goal_shuttle_cpp http://127.0.0.1:32783/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,983: +SERVICE [/test_goal_shuttle_cpp/get_loggers] /test_goal_shuttle_cpp http://127.0.0.1:32783/
+[rosmaster.master][INFO] 1970-01-01 08:37:30,985: +SERVICE [/test_goal_shuttle_cpp/set_logger_level] /test_goal_shuttle_cpp http://127.0.0.1:32783/
+[rosmaster.master][INFO] 1970-01-01 08:37:31,028: publisherUpdate[/rosout] -> http://127.0.0.1:36271/ ['http://127.0.0.1:32783/']
+[rosmaster.master][INFO] 1970-01-01 08:37:31,037: publisherUpdate[/rosout] -> http://127.0.0.1:36271/ ['http://127.0.0.1:32783/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 08:37:31,339: -PUB [/rosout] /test_goal_shuttle_cpp http://127.0.0.1:32783/
+[rosmaster.master][INFO] 1970-01-01 08:37:31,340: -SERVICE [/test_goal_shuttle_cpp/get_loggers] /test_goal_shuttle_cpp rosrpc://127.0.0.1:53175
+[rosmaster.master][INFO] 1970-01-01 08:37:31,341: -SERVICE [/test_goal_shuttle_cpp/set_logger_level] /test_goal_shuttle_cpp rosrpc://127.0.0.1:53175
+[rosmaster.master][INFO] 1970-01-01 08:37:31,436: publisherUpdate[/rosout] -> http://127.0.0.1:36271/ []
+[rosmaster.master][INFO] 1970-01-01 08:37:31,438: publisherUpdate[/rosout] -> http://127.0.0.1:36271/ []: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 1970-01-01 08:37:31,539: -PUB [/rosout_agg] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:31,540: -SUB [/rosout] /rosout http://127.0.0.1:36271/
+[rosmaster.master][INFO] 1970-01-01 08:37:31,541: -SERVICE [/rosout/get_loggers] /rosout rosrpc://127.0.0.1:58235
+[rosmaster.master][INFO] 1970-01-01 08:37:31,542: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://127.0.0.1:58235
+[rosmaster.main][INFO] 1970-01-01 08:37:31,595: keyboard interrupt, will exit
+[rosmaster.main][INFO] 1970-01-01 08:37:31,595: stopping master...
+[rospy.core][INFO] 1970-01-01 08:37:31,596: signal_shutdown [atexit]
